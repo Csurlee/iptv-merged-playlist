@@ -1,6 +1,6 @@
 # EPG coverage
 
-Built 2026-11-30 16:14 UTC. **2460 of 7739 playlist entries (31.8%)** have guide data; 1396 guide channels, 193477 programmes, 7 days ahead.
+Built 2026-12-01 23:24 UTC. **2445 of 7739 playlist entries (31.6%)** have guide data; 1387 guide channels, 182949 programmes, 7 days ahead.
 
 | Country | Entries | With guide | % |
 |---|---:|---:|---:|
@@ -20,9 +20,9 @@ Built 2026-11-30 16:14 UTC. **2460 of 7739 playlist entries (31.8%)** have guide
 | Finland | 81 | 38 | 47% |
 | France | 485 | 151 | 31% |
 | Germany | 486 | 135 | 28% |
-| Greece | 114 | 58 | 51% |
+| Greece | 114 | 57 | 50% |
 | Holy See (Vatican City State) | 3 | 3 | 100% |
-| Hungary | 307 | 147 | 48% |
+| Hungary | 307 | 146 | 48% |
 | Iceland | 8 | 4 | 50% |
 | Ireland | 28 | 10 | 36% |
 | Italy | 784 | 132 | 17% |
@@ -44,12 +44,12 @@ Built 2026-11-30 16:14 UTC. **2460 of 7739 playlist entries (31.8%)** have guide
 | San Marino | 2 | 0 | 0% |
 | Serbia | 59 | 51 | 86% |
 | Slovakia | 117 | 35 | 30% |
-| Slovenia | 24 | 22 | 92% |
+| Slovenia | 24 | 21 | 88% |
 | Spain | 495 | 97 | 20% |
 | Sweden | 247 | 15 | 6% |
 | Switzerland | 38 | 22 | 58% |
 | Turkey | 242 | 89 | 37% |
-| Ukraine | 239 | 156 | 65% |
+| Ukraine | 239 | 144 | 60% |
 | United Kingdom | 850 | 269 | 32% |
 
 Sources that failed to download this run: cy, ee, ie, mc, md, sk
