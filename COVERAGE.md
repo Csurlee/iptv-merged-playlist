@@ -1,6 +1,6 @@
 # EPG coverage
 
-Built 2026-12-04 05:57 UTC. **2457 of 7739 playlist entries (31.7%)** have guide data; 1393 guide channels, 176168 programmes, 7 days ahead.
+Built 2026-12-05 14:06 UTC. **2458 of 7739 playlist entries (31.8%)** have guide data; 1394 guide channels, 194804 programmes, 7 days ahead.
 
 | Country | Entries | With guide | % |
 |---|---:|---:|---:|
@@ -25,7 +25,7 @@ Built 2026-12-04 05:57 UTC. **2457 of 7739 playlist entries (31.7%)** have guide
 | Hungary | 307 | 147 | 48% |
 | Iceland | 8 | 4 | 50% |
 | Ireland | 28 | 10 | 36% |
-| Italy | 784 | 131 | 17% |
+| Italy | 784 | 132 | 17% |
 | Kosovo | 11 | 0 | 0% |
 | Latvia | 21 | 12 | 57% |
 | Lithuania | 21 | 15 | 71% |
