@@ -1,6 +1,6 @@
 # EPG coverage
 
-Built 2026-12-06 14:16 UTC. **2458 of 7739 playlist entries (31.8%)** have guide data; 1394 guide channels, 199442 programmes, 7 days ahead.
+Built 2026-12-07 16:09 UTC. **2460 of 7739 playlist entries (31.8%)** have guide data; 1396 guide channels, 195703 programmes, 7 days ahead.
 
 | Country | Entries | With guide | % |
 |---|---:|---:|---:|
@@ -13,7 +13,7 @@ Built 2026-12-06 14:16 UTC. **2458 of 7739 playlist entries (31.8%)** have guide
 | Bulgaria | 75 | 38 | 51% |
 | Croatia | 38 | 32 | 84% |
 | Cyprus | 22 | 9 | 41% |
-| Czech Republic | 109 | 83 | 76% |
+| Czech Republic | 109 | 85 | 78% |
 | Denmark | 265 | 14 | 5% |
 | Estonia | 31 | 0 | 0% |
 | Faroe Islands | 2 | 0 | 0% |
