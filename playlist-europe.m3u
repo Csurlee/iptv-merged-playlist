@@ -11621,7 +11621,7 @@ https://dash4.antik.sk/live/test_tv9/playlist.m3u8
 https://dash4.antik.sk/live/test_tvp_info/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPPolonia.pl" group-title="Slovakia",TVP Polonia
 https://dash2.antik.sk/live/test_tvp_polonia/playlist.m3u8
-#EXTINF:-1 tvg-id="TVP.World.pl" group-title="Slovakia",TVP World
+#EXTINF:-1 tvg-id="TVP.World.HD.pl" group-title="Slovakia",TVP World
 https://dash2.antik.sk/live/test_tvp_world/playlist.m3u8
 #EXTINF:-1 tvg-id="TVT.sk@SD" group-title="Slovakia",TVT (486p)
 https://5ca49f2417d90.streamlock.net/live/turzovka/playlist.m3u8

@@ -1,6 +1,6 @@
 # EPG coverage
 
-Built 2026-12-07 16:09 UTC. **2460 of 7739 playlist entries (31.8%)** have guide data; 1396 guide channels, 195703 programmes, 7 days ahead.
+Built 2026-12-08 16:15 UTC. **2460 of 7739 playlist entries (31.8%)** have guide data; 1396 guide channels, 186117 programmes, 7 days ahead.
 
 | Country | Entries | With guide | % |
 |---|---:|---:|---:|
