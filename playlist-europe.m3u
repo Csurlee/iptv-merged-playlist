@@ -834,7 +834,7 @@ http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
 http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="HGTV.cz" group-title="Czech Republic",HGTV
 http://88.212.15.50/live/test_hgtv_hevc_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="History.(pl).cz" group-title="Czech Republic",History
+#EXTINF:-1 tvg-id="History.Channel.cz" group-title="Czech Republic",History
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://88.212.15.50/live/test_history/playlist.m3u8
 #EXTINF:-1 tvg-id="History2.cz" group-title="Czech Republic",History2
@@ -2784,7 +2784,7 @@ https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovela
 https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ScreamIN.fr@SD" group-title="France",Zylo ScreamIN (1080p)
 https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8
-#EXTINF:-1 tvg-id="123.tv.de" group-title="Germany",1-2-3 TV (270p)
+#EXTINF:-1 tvg-id="1-2-3tv.de" group-title="Germany",1-2-3 TV (270p)
 https://123tv-mx1.flex-cdn.net/index.m3u8
 #EXTINF:-1 group-title="Germany",21 Jump Street
 https://jmp2.uk/plu-686cffbf3ffa5e0c91cdcfb3.m3u8
@@ -2802,15 +2802,15 @@ https://adriaapp.b-cdn.net/1080p/index.m3u8
 https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8
 #EXTINF:-1 tvg-id="AdventureEarth.de@SD" group-title="Germany",Adventure Earth (720p)
 https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="AlexBerlin.de@SD" group-title="Germany",Alex Berlin (1080p)
+#EXTINF:-1 tvg-id="ALEXBerlin.de" group-title="Germany",Alex Berlin (1080p)
 https://alex-stream.rosebud-media.de/bounce/alexlivetv50.smil/index.m3u8
 #EXTINF:-1 tvg-id="AllehassenChris.de@DACH" group-title="Germany",Alle hassen Chris
 https://jmp2.uk/plu-622f6e1e2792150007e0b2ff.m3u8
-#EXTINF:-1 tvg-id="AllgauTV.de@SD" group-title="Germany",Allgäu TV (1080p)
+#EXTINF:-1 tvg-id="allgautv.de" group-title="Germany",Allgäu TV (1080p)
 https://stream01.welocal.stream/stream/fhd-allgaeutv_25679/ngrp:stream_all/playlist.m3u8
-#EXTINF:-1 tvg-id="AltenburgTV.de@SD" group-title="Germany",Altenburg TV
+#EXTINF:-1 tvg-id="altenburgtv.de" group-title="Germany",Altenburg TV
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/132661/132661_264_live.m3u8
-#EXTINF:-1 tvg-id="AltenburgTV.de@SD" group-title="Germany",Altenburg TV (1080p)
+#EXTINF:-1 tvg-id="altenburgtv.de" group-title="Germany",Altenburg TV (1080p)
 https://58de7a369a9c4.streamlock.net/abgtv/abgtv_1080p/playlist.m3u8
 #EXTINF:-1 group-title="Germany",Amasia (720p)
 https://splendid-film-amasia-1-eu.rakuten.wurl.tv/playlist.m3u8
@@ -2820,13 +2820,13 @@ https://jmp2.uk/plu-663a163f8ea5560008a3f234.m3u8
 https://jmp2.uk/plu-655ca57e4261ca00080b3a04.m3u8
 #EXTINF:-1 tvg-id="ANIMALKINGDOM.de@SD" group-title="Germany",ANIMAL KINGDOM (720p)
 https://cdn6.goprimetime.info/feed/202306140918/LC18/index.m3u8
-#EXTINF:-1 tvg-id="ANIXE.de" group-title="Germany",Anixe + (360p)
+#EXTINF:-1 tvg-id="ANIXE+.de" group-title="Germany",Anixe + (360p)
 https://ma.anixa.tv/clips/stream/anixesd/index.m3u8
-#EXTINF:-1 tvg-id="AnixeHDSerie.de@SD" group-title="Germany",Anixe HD Serie (360p)
+#EXTINF:-1 tvg-id="ANIXESerie.de" group-title="Germany",Anixe HD Serie (360p)
 https://ma.anixa.tv/clips/stream/anixehd/index.m3u8
-#EXTINF:-1 tvg-id="ARD.alpha.de" group-title="Germany",ARD-alpha (720p)
+#EXTINF:-1 tvg-id="ARD-alpha.de" group-title="Germany",ARD-alpha (720p)
 https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
-#EXTINF:-1 tvg-id="ARD.alpha.de" group-title="Germany",ARD-alpha (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="ARD-alpha.de" group-title="Germany",ARD-alpha (720p) [Not 24/7]
 https://brlive-lh.akamaihd.net/i/bralpha_germany@119899/master.m3u8
 #EXTINF:-1 tvg-id="AristoTV.de@SD" group-title="Germany",Aristo TV (360p)
 https://ma.anixa.tv/clips/stream/aristo/index.m3u8
@@ -2850,11 +2850,11 @@ https://jmp2.uk/plu-62bc1784120ba80007935aaa.m3u8
 https://jmp2.uk/plu-6914913274601d957ae35565.m3u8
 #EXTINF:-1 group-title="Germany",Axel!
 https://jmp2.uk/plu-667d63d236a2f90008f72269.m3u8
-#EXTINF:-1 tvg-id="BadenTV.de@SD" group-title="Germany",Baden TV (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="BadenTV.de" group-title="Germany",Baden TV (1080p) [Not 24/7]
 http://badentv-stream2.siebnich.info/rtplive/btv.stream/live.m3u8
-#EXTINF:-1 tvg-id="BadenTV.de@SD" group-title="Germany",Baden TV (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="BadenTV.de" group-title="Germany",Baden TV (1080p) [Not 24/7]
 http://badentv-stream2.siebnich.info/rtplive/btv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="BadenTV.de@SD" group-title="Germany",Baden TV (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="BadenTV.de" group-title="Germany",Baden TV (1080p) [Not 24/7]
 https://cdn.icu.de/rtplive/btv.stream/playlist.m3u8
 #EXTINF:-1 group-title="Germany",BBC Top Gear Germany (1080p)
 https://amg00793-amg00793c44-rakuten-de-5538.playouts.now.amagi.tv/playlist.m3u8
@@ -2864,7 +2864,7 @@ https://jmp2.uk/plu-60e4519e6873180007d3cddb.m3u8
 https://jmp2.uk/plu-630348a54c48ce00077eb6c7.m3u8
 #EXTINF:-1 tvg-id="BeverlyHills90210.de@DACH" group-title="Germany",Beverly Hills 90210
 https://jmp2.uk/plu-60afb576053df900076fa2f0.m3u8
-#EXTINF:-1 tvg-id="Bibel.TV.de" group-title="Germany",Bibel TV (720p)
+#EXTINF:-1 tvg-id="BibelTV.de" group-title="Germany",Bibel TV (720p)
 https://bibint01.iptv-playoutcenter.de/bibint01/bibint01.stream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="BibelTVImpuls.de@SD" group-title="Germany",Bibel TV Impuls (720p)
 https://bibeltv02.iptv-playoutcenter.de/bibeltv02/bibeltv02.stream_1/playlist.m3u8
@@ -2880,9 +2880,9 @@ https://58bd5b7a98e04.streamlock.net/medienasa-live/_definst_/BLKonline_high/pla
 https://58bd5b7a98e04.streamlock.net/medienasa-live/_definst_/mp4:BLKonline_high/playlist.m3u8?ref=medienportal-sachsen-
 #EXTINF:-1 group-title="Germany",Blue Mountain State
 https://jmp2.uk/plu-67ff7dd84906b1acfad97330.m3u8
-#EXTINF:-1 tvg-id="BRFernsehen.de@Nord" group-title="Germany",BR Fernsehen Nord (720p)
+#EXTINF:-1 tvg-id="BRFernsehenNord.de" group-title="Germany",BR Fernsehen Nord (720p)
 https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
-#EXTINF:-1 tvg-id="BRFernsehen.de@Sud" group-title="Germany",BR Fernsehen Sud (1080p)
+#EXTINF:-1 tvg-id="BRFernsehenSud.de" group-title="Germany",BR Fernsehen Sud (1080p)
 https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8
 #EXTINF:-1 group-title="Germany",Bronco (720p)
 https://jmp2.uk/plu-684ac10236c9361b1977f7bc.m3u8
@@ -2898,7 +2898,7 @@ https://jmp2.uk/plu-5d4947590ba40f75dc29c26b.m3u8
 https://jmp2.uk/plu-60afbad343e3840007164348.m3u8
 #EXTINF:-1 tvg-id="Cheers.de@DACH" group-title="Germany",Cheers
 https://jmp2.uk/plu-611e7f224676bf00076a4d8d.m3u8
-#EXTINF:-1 tvg-id="SachsenFernsehenChemnitz.de@SD" group-title="Germany",Chemnitz Fernsehen (1080p)
+#EXTINF:-1 tvg-id="ChemnitzFernsehen.de" group-title="Germany",Chemnitz Fernsehen (1080p)
 https://chemnitz.iptv-playoutcenter.de/chemnitz/chemnitzfernsehen.stream_1/playlist.m3u8
 #EXTINF:-1 tvg-id="CiraTV.de@SD" group-title="Germany",Cira TV
 https://cira-tv.akamaized.net/hls/stream_0.m3u8
@@ -2906,15 +2906,15 @@ https://cira-tv.akamaized.net/hls/stream_0.m3u8
 https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8
 #EXTINF:-1 group-title="Germany",CNN Headlines International
 https://jmp2.uk/plu-66337e365a402e00087eccaf.m3u8
-#EXTINF:-1 tvg-id="Comedy.Central.de" group-title="Germany",Comedy Central
+#EXTINF:-1 tvg-id="ComedyCentral.de" group-title="Germany",Comedy Central
 https://ma.anixa.tv/clips/stream/comedy_central/playlist.php
 #EXTINF:-1 tvg-id="ComedyCentralSouthPark.de@DACH" group-title="Germany",Comedy Central South Park
 https://jmp2.uk/plu-60c716084d842c00085f6e64.m3u8
 #EXTINF:-1 tvg-id="DaVinciAsia.de@Vietnam" group-title="Germany",Da Vinci Asia Vietnam (1080p)
 https://vmttv.dpdns.org/tv360/?id=davinci-hd
-#EXTINF:-1 tvg-id="Das.Erste.de" group-title="Germany",Das Erste HD (1080p)
+#EXTINF:-1 tvg-id="DasErste.de" group-title="Germany",Das Erste HD (1080p)
 https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8
-#EXTINF:-1 tvg-id="Das.Erste.de" group-title="Germany",Das Erste HD (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="DasErste.de" group-title="Germany",Das Erste HD (1080p) [Geo-blocked]
 https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
 #EXTINF:-1 tvg-id="DASDING908.de@SD" group-title="Germany",DASDING 90.8 (720p)
 https://swrdasdingvr-hls.akamaized.net/hls/live/2018681/dasdingvr/master.m3u8
@@ -2928,11 +2928,11 @@ https://jmp2.uk/plu-64afe50c5dc16600087f3227.m3u8
 https://wdrmediagroup-defatv-1-eu.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Deluxe.Dance.de" group-title="Germany",Deluxe Dance (1080p)
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
-#EXTINF:-1 tvg-id="Deluxe.Lounge.de" group-title="Germany",Deluxe Lounge (720p)
+#EXTINF:-1 tvg-id="DeluxeLounge.de" group-title="Germany",Deluxe Lounge (720p)
 https://jmp2.uk/stvp-CHAJ0500413A
-#EXTINF:-1 tvg-id="DELUXE.MUSIC.de" group-title="Germany",Deluxe Music (720p)
+#EXTINF:-1 tvg-id="DeluxeMusic.de" group-title="Germany",Deluxe Music (720p)
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
-#EXTINF:-1 tvg-id="Deluxe.Rap.de" group-title="Germany",Deluxe Rap (1080p)
+#EXTINF:-1 tvg-id="DeluxeRap.de" group-title="Germany",Deluxe Rap (1080p)
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
 #EXTINF:-1 group-title="Germany",Der Bergdoktor
 https://jmp2.uk/plu-69b0167477cdde1f05c8a625.m3u8
@@ -2948,17 +2948,17 @@ https://jmp2.uk/plu-69c2ac2b14c0213702da7a29.m3u8
 https://jmp2.uk/plu-66c6fc06489bab0008b6f9da.m3u8
 #EXTINF:-1 group-title="Germany",Die Sieben-Millionen-Dollar-Frau (684p)
 https://jmp2.uk/plu-677fb078a4af36ad50111032.m3u8
-#EXTINF:-1 tvg-id="Disney.Channel.de" group-title="Germany",Disney Channel
+#EXTINF:-1 tvg-id="DisneyChannel.de" group-title="Germany",Disney Channel
 http://178.27.12.3:9981/stream/channelid/269948147?profile=pass
-#EXTINF:-1 tvg-id="Disney.Channel.de" group-title="Germany",Disney Channel (576p)
+#EXTINF:-1 tvg-id="DisneyChannel.de" group-title="Germany",Disney Channel (576p)
 https://s6.hopslan.com/disneyX/index.m3u8
-#EXTINF:-1 tvg-id="Disney.Channel.de" group-title="Germany",Disney Channel HD
+#EXTINF:-1 tvg-id="DisneyChannel.de" group-title="Germany",Disney Channel HD
 http://109.85.181.77:9981/stream/channelid/652495718?profile=pass
 #EXTINF:-1 tvg-id="DMAX.de" group-title="Germany",DMAX (576p)
 http://5.180.164.197:8080/DMAX/index.m3u8
 #EXTINF:-1 tvg-id="DMF.de" group-title="Germany",DMF (1080p) [Not 24/7]
 https://d-m-f.iptv-playoutcenter.de/dmf/dmf1/playlist.m3u8
-#EXTINF:-1 tvg-id="Dokusat.de" group-title="Germany",Dokusat (1080p)
+#EXTINF:-1 tvg-id="dokusat.de" group-title="Germany",Dokusat (1080p)
 https://muc3.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8
 #EXTINF:-1 group-title="Germany",Dominance FC TV
 https://jmp2.uk/plu-685aaec481c345899e4458bb.m3u8
@@ -2966,40 +2966,40 @@ https://jmp2.uk/plu-685aaec481c345899e4458bb.m3u8
 https://jmp2.uk/plu-686d004094a028da3aac8cb0.m3u8
 #EXTINF:-1 tvg-id="DrakeJosh.de@DACH" group-title="Germany",Drake & Josh
 https://jmp2.uk/plu-65a67c494a10d800085cab06.m3u8
-#EXTINF:-1 tvg-id="SachsenFernsehenDresden.de@SD" group-title="Germany",Dresden Fernsehen (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="DresdenFernsehen.de" group-title="Germany",Dresden Fernsehen (1080p) [Not 24/7]
 https://dresden.iptv-playoutcenter.de/dresden/dresdenfernsehen.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="DW.de@Arabic" group-title="Germany",DW Arabic (1080p)
+#EXTINF:-1 tvg-id="DW.de" group-title="Germany",DW Arabic (1080p)
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
-#EXTINF:-1 tvg-id="DW.de@English" group-title="Germany",DW English (1080p)
+#EXTINF:-1 tvg-id="DW.de" group-title="Germany",DW English (1080p)
 https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
-#EXTINF:-1 tvg-id="DW.de@English" group-title="Germany",DW English (1080p)
+#EXTINF:-1 tvg-id="DW.de" group-title="Germany",DW English (1080p)
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
-#EXTINF:-1 tvg-id="DW.de@English" group-title="Germany",DW English (1080p)
+#EXTINF:-1 tvg-id="DW.de" group-title="Germany",DW English (1080p)
 https://freem3u.xyz/api/live/play.m3u8?vid=109
-#EXTINF:-1 tvg-id="DW.de@English" group-title="Germany",DW English (576p)
+#EXTINF:-1 tvg-id="DW.de" group-title="Germany",DW English (576p)
 http://stream.mcquack.net/440/index.m3u8
-#EXTINF:-1 tvg-id="DW.de@English" group-title="Germany",DW English (576p)
+#EXTINF:-1 tvg-id="DW.de" group-title="Germany",DW English (576p)
 https://cdn-7.pishow.tv/live/431/master.m3u8
-#EXTINF:-1 tvg-id="DW.de@English" group-title="Germany",DW English (576p)
+#EXTINF:-1 tvg-id="DW.de" group-title="Germany",DW English (576p)
 https://mumt05.tangotv.in/87NeALx2DWTV/index.m3u8
-#EXTINF:-1 tvg-id="DW.de@English" group-title="Germany",DW English (576p)
+#EXTINF:-1 tvg-id="DW.de" group-title="Germany",DW English (576p)
 https://tvsen6.aynaott.com/Qq3s5WR2/index.m3u8
-#EXTINF:-1 tvg-id="DW.de@English" group-title="Germany",DW English (576p)
+#EXTINF:-1 tvg-id="DW.de" group-title="Germany",DW English (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/116/116_0.m3u8
-#EXTINF:-1 tvg-id="DW.de@English" group-title="Germany",DW English (720p)
+#EXTINF:-1 tvg-id="DW.de" group-title="Germany",DW English (720p)
 http://170.83.16.50/DW/index.m3u8
-#EXTINF:-1 tvg-id="DW.de@English" group-title="Germany",DW English (720p)
+#EXTINF:-1 tvg-id="DW.de" group-title="Germany",DW English (720p)
 https://stream8.cinerama.uz/1418/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="DW.de@Espanol" group-title="Germany",DW Espanol (1080p)
+#EXTINF:-1 tvg-id="DW.de" group-title="Germany",DW Espanol (1080p)
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
-#EXTINF:-1 tvg-id="DW.de@Espanol" group-title="Germany",DW Espanol (1080p)
+#EXTINF:-1 tvg-id="DW.de" group-title="Germany",DW Espanol (1080p)
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=16660
-#EXTINF:-1 tvg-id="DW.de@Espanol" group-title="Germany",DW Espanol (720p)
+#EXTINF:-1 tvg-id="DW.de" group-title="Germany",DW Espanol (720p)
 http://45.162.231.38:7779/DW/index.m3u8
-#EXTINF:-1 tvg-id="DW.de@Espanol" group-title="Germany",DW Espanol (720p)
+#EXTINF:-1 tvg-id="DW.de" group-title="Germany",DW Espanol (720p)
 http://138.121.15.230:9002/DW/index.m3u8
-#EXTINF:-1 tvg-id="DW.de@Russian" group-title="Germany",DW Russian (1080p)
+#EXTINF:-1 tvg-id="DW.de" group-title="Germany",DW Russian (1080p)
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
 #EXTINF:-1 group-title="Germany",Dyn Sport Mix (720p)
 https://jmp2.uk/plu-6866525c8a412a0e95c438b4.m3u8
@@ -3037,9 +3037,9 @@ https://jmp2.uk/plu-68d277fb12bf71eaaed3e9f1.m3u8
 https://rivermonstergermany-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Germany",Fluss-Monster
 https://jmp2.uk/plu-62a0b2aff4cf470007e47e29.m3u8
-#EXTINF:-1 tvg-id="FolxMusicTelevision.de@SD" group-title="Germany",Folx Music Television
+#EXTINF:-1 tvg-id="FOLXMUSICTELEVISION.de" group-title="Germany",Folx Music Television
 https://folxapp.b-cdn.net/1080p/index.m3u8
-#EXTINF:-1 tvg-id="FrankenFernsehen.de@SD" group-title="Germany",Franken Fernsehen (Nürnberg) (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="FrankenFernsehen.de" group-title="Germany",Franken Fernsehen (Nürnberg) (1080p) [Not 24/7]
 https://frankentv.iptv-playoutcenter.de/frankentv/frankentv.stream_1/playlist.m3u8
 #EXTINF:-1 group-title="Germany",FrankenPlus (1080p)
 https://stream01.welocal.stream/stream/fhd-frankenplus_119/ngrp:stream_all/playlist.m3u8
@@ -3055,7 +3055,7 @@ https://jmp2.uk/plu-6447dea7e94c380008dba94c.m3u8
 https://jmp2.uk/plu-68d27437e6767bdeb23f0336.m3u8
 #EXTINF:-1 group-title="Germany",Graham Norton Germany (1080p)
 https://amg00654-itv-amg00654c37-rakuten-de-7600.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Hamburg.1.de" group-title="Germany",Hamburg 1 (1080p)
+#EXTINF:-1 tvg-id="Hamburg1.de" group-title="Germany",Hamburg 1 (1080p)
 https://stream.hamburg1.de/live_abr/hamburg1_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="Handystar.de@SD" group-title="Germany",Handystar (404p) [Not 24/7]
 https://sparhandytv.cdn.ses-ps.com/live/channel01/hls/index.m3u8
@@ -3067,7 +3067,7 @@ https://jmp2.uk/plu-644257fe7cb4b100081ed874.m3u8
 https://hellskitchengermany-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="HopeChannelGerman.de@SD" group-title="Germany",Hope Channel German (1080p)
 https://customer-x8zydurm357k8j9p.cloudflarestream.com/5b46490d20cdd87fcac238b0027813e0/manifest/video.m3u8
-#EXTINF:-1 tvg-id="HR.de" tvg-name="HR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/HR-Fernsehen_Logo_2023.svg/500px-HR-Fernsehen_Logo_2023.svg.png" tvg-country="DE" group-title="Germany",HR Ⓖ
+#EXTINF:-1 tvg-id="hr.de" tvg-name="HR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/HR-Fernsehen_Logo_2023.svg/500px-HR-Fernsehen_Logo_2023.svg.png" tvg-country="DE" group-title="Germany",HR Ⓖ
 https://hrhlsde.akamaized.net/hls/live/2024526/hrhlsde/master.m3u8
 #EXTINF:-1 tvg-id="hrfernsehen.de@SD" group-title="Germany",hr-fernsehen (1080p)
 https://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8
@@ -3087,9 +3087,9 @@ https://relay2.cdn.fem-net.de/hls/loop/istuff_live/istuff_live-720p.m3u8
 https://jmp2.uk/plu-61b33085897b9d000702b72e.m3u8
 #EXTINF:-1 tvg-id="Juwelo.de@SD" group-title="Germany",Juwelo (720p)
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/7441/7441_264_live.m3u8
-#EXTINF:-1 tvg-id="kabel.eins.Doku.de" group-title="Germany",kabel eins Doku
+#EXTINF:-1 tvg-id="KabelEinsDoku.de" group-title="Germany",kabel eins Doku
 http://178.27.12.3:9981/stream/channelid/1958526590?profile=pass
-#EXTINF:-1 tvg-id="kabel.eins.Doku.de" group-title="Germany",kabel eins Doku (720p)
+#EXTINF:-1 tvg-id="KabelEinsDoku.de" group-title="Germany",kabel eins Doku (720p)
 https://s6.hopslan.com/dokuX/index.m3u8
 #EXTINF:-1 tvg-id="Kanal12SprembergTV.de@SD" group-title="Germany",Kanal12 Spremberg TV (404p) [Not 24/7]
 https://58de7a369a9c4.streamlock.net/sprembergtv/live/playlist.m3u8
@@ -3097,9 +3097,9 @@ https://58de7a369a9c4.streamlock.net/sprembergtv/live/playlist.m3u8
 https://elephant.t62a.com/hls/8103/index.m3u8
 #EXTINF:-1 tvg-id="KaufBeiTV.de@SD" group-title="Germany",KaufBei TV (576p)
 https://api.alpaca.t62a.com/hls/9103/index.m3u8
-#EXTINF:-1 tvg-id="KIKA.de" group-title="Germany",KiKA (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="KiKA.de" group-title="Germany",KiKA (1080p) [Geo-blocked]
 https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8
-#EXTINF:-1 tvg-id="KIKA.de" group-title="Germany",KiKA (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="KiKA.de" group-title="Germany",KiKA (1080p) [Not 24/7]
 https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8
 #EXTINF:-1 group-title="Germany",Krimi (720p)
 https://4dad3dcf.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0FSRFBsdXNLcmltaV9ITFM/playlist.m3u8
@@ -3123,9 +3123,9 @@ http://58bd5b7a98e04.streamlock.net/medienasa-live/kulturmd_high/playlist.m3u8
 https://5acade5fc0c29.streamlock.net/OKGera/tmbz_live_high.stream/playlist.m3u8
 #EXTINF:-1 group-title="Germany",Ladykracher
 https://jmp2.uk/plu-667d3534ca74680008696051.m3u8
-#EXTINF:-1 tvg-id="Lausitzwelle.de@SD" group-title="Germany",Lausitzwelle (1080p)
+#EXTINF:-1 tvg-id="LAUSITZWELLE.de" group-title="Germany",Lausitzwelle (1080p)
 https://h056.video-stream-hosting.de/easycast11-live/_definst_/mp4:livestreamhd2/playlist.m3u8?ref=
-#EXTINF:-1 tvg-id="LEIPZIG.FERNSEHEN.de" group-title="Germany",Leipzig Fernsehen (1080p)
+#EXTINF:-1 tvg-id="LeipzigFernsehen.de" group-title="Germany",Leipzig Fernsehen (1080p)
 https://leipzig.iptv-playoutcenter.de/leipzig/leipzigfernsehen.stream_1/playlist.m3u8
 #EXTINF:-1 group-title="Germany",Liebe Sünde
 https://jmp2.uk/plu-68d276ce59fd82da32267d0d.m3u8
@@ -3151,11 +3151,11 @@ https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/index.m3u8
 https://mdrtvsahls.akamaized.net/hls/live/2016879/mdrtvsa/index.m3u8
 #EXTINF:-1 tvg-id="MDRFernsehen.de@Thuringen" group-title="Germany",MDR Fernsehen Thüringen (1080p) [Geo-blocked]
 https://mdrtvthhls.akamaized.net/hls/live/2016880/mdrtvth/index.m3u8
-#EXTINF:-1 tvg-id="MDRFernsehenSachsen.de" tvg-name="MDR Sachsen" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/500px-MDR_Logo_2017.svg.png" tvg-country="DE" group-title="Germany",MDR Sachsen Ⓖ
+#EXTINF:-1 tvg-id="MDRSachsen.de" tvg-name="MDR Sachsen" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/500px-MDR_Logo_2017.svg.png" tvg-country="DE" group-title="Germany",MDR Sachsen Ⓖ
 https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/master.m3u8
-#EXTINF:-1 tvg-id="MDRFernsehenSachsenAnhalt.de" tvg-name="MDR Sachsen-Anhalt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/500px-MDR_Logo_2017.svg.png" tvg-country="DE" group-title="Germany",MDR Sachsen-Anhalt Ⓖ
+#EXTINF:-1 tvg-id="MDRSachsen-Anhalt.de" tvg-name="MDR Sachsen-Anhalt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/500px-MDR_Logo_2017.svg.png" tvg-country="DE" group-title="Germany",MDR Sachsen-Anhalt Ⓖ
 https://mdrtvsahls.akamaized.net/hls/live/2016879/mdrtvsa/master.m3u8
-#EXTINF:-1 tvg-id="MDRFernsehenThuringen.de" tvg-name="MDR Thüringen" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/500px-MDR_Logo_2017.svg.png" tvg-country="DE" group-title="Germany",MDR Thüringen Ⓖ
+#EXTINF:-1 tvg-id="MDRThuringen.de" tvg-name="MDR Thüringen" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/500px-MDR_Logo_2017.svg.png" tvg-country="DE" group-title="Germany",MDR Thüringen Ⓖ
 https://mdrtvthhls.akamaized.net/hls/live/2016880/mdrtvth/master.m3u8
 #EXTINF:-1 tvg-id="PlutoTVMelrosePlace.us@Spain" group-title="Germany",Melrose Place
 https://jmp2.uk/plu-64be745340962900080b55e7.m3u8
@@ -3167,13 +3167,13 @@ https://jmp2.uk/plu-634fe5afece2e60007c9d8b8.m3u8
 https://jmp2.uk/plu-6824539e1295f98347e95242.m3u8
 #EXTINF:-1 group-title="Germany",MODUS Super Series Darts (720p)
 https://jmp2.uk/plu-66337e6ba0a74e000889563b.m3u8
-#EXTINF:-1 tvg-id="More.than.Sports.TV.de" group-title="Germany",More Than Sports TV (1080p)
+#EXTINF:-1 tvg-id="MoreThanSportsTV.de" group-title="Germany",More Than Sports TV (1080p)
 https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
 #EXTINF:-1 group-title="Germany",Mork vom Ork
 https://jmp2.uk/plu-642ad2127ef83900085f8910.m3u8
-#EXTINF:-1 tvg-id="Motorvision.TV.de" group-title="Germany",Motorvision (576p)
+#EXTINF:-1 tvg-id="MOTORVISIONTV.de" group-title="Germany",Motorvision (576p)
 http://hls127.freeott.top:8080/Motorvision/video.m3u8
-#EXTINF:-1 tvg-id="Motorvision.TV.de" group-title="Germany",Motorvision TV (720p)
+#EXTINF:-1 tvg-id="MOTORVISIONTV.de" group-title="Germany",Motorvision TV (720p)
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=535
 #EXTINF:-1 tvg-id="Moviedome.us@Germany" group-title="Germany",MOVIEDOME (720p)
 https://jmp2.uk/plu-615c1e5ce3039400070a0547.m3u8
@@ -3193,11 +3193,11 @@ https://jmp2.uk/plu-5f9847fd513250000728a9a5.m3u8
 https://jmp2.uk/plu-5cffcf5686dfe15595fb3f56.m3u8
 #EXTINF:-1 group-title="Germany",MyTime Movie Network Germany (1080p)
 https://appletree-mytimemoviegerman-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="münchen.tv.de" group-title="Germany",München TV (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="munchentv.de" group-title="Germany",München TV (1080p) [Not 24/7]
 https://muenchentv.iptv-playoutcenter.de/muenchentv/muenchentv.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="ntv.de" group-title="Germany",n-tv
+#EXTINF:-1 tvg-id="n-tv.de" group-title="Germany",n-tv
 https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="N24.DOKU.de" group-title="Germany",N24 Doku
+#EXTINF:-1 tvg-id="N24Doku.de" group-title="Germany",N24 Doku
 https://jmp2.uk/plu-60080e8a4bf36000076a81b1.m3u8
 #EXTINF:-1 tvg-id="Nachrichten360.de@HD" group-title="Germany",Nachrichten 360 (1080p) [Geo-blocked]
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01821-lovetvfast-nachrichten360-samsungde/playlist.m3u8
@@ -3245,9 +3245,9 @@ https://dash4.antik.sk/live/test_rtl_nitro_tizen/playlist.m3u8
 https://hls1.wtnet.de/noa4hh/apple/wifi6500.m3u8
 #EXTINF:-1 tvg-id="noa4Norderstedt.de@SD" group-title="Germany",Noa 4 Norderstedt (1080p)
 https://hls1.wtnet.de/noa4/apple/wifi6500.m3u8
-#EXTINF:-1 tvg-id="NRWision.de@SD" group-title="Germany",NRWision (1080p)
+#EXTINF:-1 tvg-id="nrwision.de" group-title="Germany",NRWision (1080p)
 https://fms.nrwision.de/live/ngrp:livestreamHD.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="OberpfalzTV.de@SD" group-title="Germany",Oberpfalz TV (1080p)
+#EXTINF:-1 tvg-id="OberpfalzTV.de" group-title="Germany",Oberpfalz TV (1080p)
 https://oberpfalztv.iptv-playoutcenter.de/oberpfalztv/oberpfalztv.stream_1/playlist.m3u8
 #EXTINF:-1 tvg-id="OFTVOffenbach.de@SD" group-title="Germany",OF-TV Offenbach (720p)
 https://5864df9ceac85.streamlock.net/germanpictures-live/_definst_/mp4:streamschedule/playlist.m3u8
@@ -3289,25 +3289,25 @@ http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-stendal_high/playlist.m3u8
 http://58bd5b7a98e04.streamlock.net/medienasa-live/mp4:ok-stendal_high/playlist.m3u8
 #EXTINF:-1 tvg-id="OKTrier.de@SD" group-title="Germany",OK Trier (720p) [Geo-blocked]
 https://s.ok54.de/ott/webstream/playlist.m3u8
-#EXTINF:-1 tvg-id="OKWeinstrasseNeustadt.de@SD" group-title="Germany",OK Weinstraße (Neustadt) (432p) [Geo-blocked]
+#EXTINF:-1 tvg-id="OKWeinstrabe.de" group-title="Germany",OK Weinstraße (Neustadt) (432p) [Geo-blocked]
 https://s.ok54.de/okweinstrasse/okweinstrasse/playlist.m3u8
 #EXTINF:-1 tvg-id="OKWernigerode.de@SD" group-title="Germany",OK Wernigerode (1080p)
 http://58bd5b7a98e04.streamlock.net/medienasa-live/mp4:ok-wernigerode_high/playlist.m3u8
 #EXTINF:-1 tvg-id="OKWernigerode.de@SD" group-title="Germany",OK Wernigerode (1080p)
 http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-wernigerode_high/playlist.m3u8
-#EXTINF:-1 tvg-id="OKTVLudwigshafen.de@SD" group-title="Germany",OK-TV Ludwigshafen (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="OKTVLudwigshafen.de" group-title="Germany",OK-TV Ludwigshafen (720p) [Geo-blocked]
 https://s.ok54.de/oklu/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="OK4.de@SD" group-title="Germany",OK4 (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="OK4.de" group-title="Germany",OK4 (720p) [Geo-blocked]
 https://s.ok54.de/abr_ok4/live/playlist.m3u8
 #EXTINF:-1 tvg-id="OK54.de@SD" group-title="Germany",OK54 (720p) [Geo-blocked]
 https://s.ok54.de/ott/webstream/tv/webstream_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="OneAdria.de@SD" group-title="Germany",One Adria
 https://oneadriaapp.b-cdn.net/1080p/index.m3u8
-#EXTINF:-1 tvg-id="OneMusicTelevision.de@SD" group-title="Germany",One Music Television
+#EXTINF:-1 tvg-id="ONEMUSICTELEVISION.de" group-title="Germany",One Music Television
 https://oneapp.b-cdn.net/1080p/index.m3u8
 #EXTINF:-1 tvg-id="ONE.de" tvg-name="ONE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/One_2022.svg/500px-One_2022.svg.png" tvg-country="DE" group-title="Germany",ONE Ⓖ
 https://mcdn-one.ard.de/ardone/hls/master.m3u8
-#EXTINF:-1 tvg-id="OstWest.de@SD" group-title="Germany",Ost West (576p)
+#EXTINF:-1 tvg-id="OstWest.de" group-title="Germany",Ost West (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://hls127.freeott.top:8080/OstWest/video.m3u8
 #EXTINF:-1 tvg-id="OstWest24.de@SD" group-title="Germany",Ost West 24 (1080p)
@@ -3327,9 +3327,9 @@ https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk4/_definst_/live/video/hk4_d
 https://jmp2.uk/plu-686cfef52704ca31d85c4bf1.m3u8
 #EXTINF:-1 tvg-id="PerryMason.de@DACH" group-title="Germany",Perry Mason
 https://jmp2.uk/plu-64eddc3485efec00085b0369.m3u8
-#EXTINF:-1 tvg-id="PHOENIX.de" group-title="Germany",Phoenix (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="phoenix.de" group-title="Germany",Phoenix (720p) [Geo-blocked]
 https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8
-#EXTINF:-1 tvg-id="PHOENIX.de" tvg-name="Phoenix" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Phoenix-logo-2018.svg/500px-Phoenix-logo-2018.svg.png" tvg-country="DE" group-title="Germany",Phoenix Ⓖ
+#EXTINF:-1 tvg-id="phoenix.de" tvg-name="Phoenix" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Phoenix-logo-2018.svg/500px-Phoenix-logo-2018.svg.png" tvg-country="DE" group-title="Germany",Phoenix Ⓖ
 https://zdf-hls-19.akamaized.net/hls/live/2016502/de/veryhigh/master.m3u8
 #EXTINF:-1 tvg-id="PlutoTVAction.de@DACH" group-title="Germany",Pluto TV Action
 https://jmp2.uk/plu-65004605110545000842035d.m3u8
@@ -3417,18 +3417,18 @@ https://jmp2.uk/plu-682453215c646751955e1204.m3u8
 https://jmp2.uk/plu-69b968ca1c36025fd0a3d92d.m3u8
 #EXTINF:-1 group-title="Germany",Profiling Paris
 https://jmp2.uk/plu-67d984c989788ef7f058b084.m3u8
-#EXTINF:-1 tvg-id="ProSieben.MAXX.de" group-title="Germany",ProSieben Maxx
+#EXTINF:-1 tvg-id="ProSiebenMAXX.de" group-title="Germany",ProSieben Maxx
 http://178.27.12.3:9981/stream/channelid/1567530044?profile=pass
-#EXTINF:-1 tvg-id="ProSieben.MAXX.de" group-title="Germany",ProSieben Maxx (576p)
+#EXTINF:-1 tvg-id="ProSiebenMAXX.de" group-title="Germany",ProSieben Maxx (576p)
 https://s6.hopslan.com/pro7maxxX/index.m3u8
-#EXTINF:-1 tvg-id="ProSieben.MAXX.de" group-title="Germany",ProSieben Maxx HD (360p)
+#EXTINF:-1 tvg-id="ProSiebenMAXX.de" group-title="Germany",ProSieben Maxx HD (360p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://lb.iptvnetwork.net/ls28/10828/playlist.m3u8
 #EXTINF:-1 tvg-id="PUNKTumFernsehen.de@SD" group-title="Germany",PUNKTum Fernsehen (1080p) [Not 24/7]
 http://58bd5b7a98e04.streamlock.net/medienasa-live/punktum_high/playlist.m3u8
 #EXTINF:-1 group-title="Germany",Quantum Leap (720p)
 https://jmp2.uk/plu-677fafd91da79bfe4fb0b4ec.m3u8
-#EXTINF:-1 tvg-id="QVCZwei.de@SD" group-title="Germany",QVC 2 Germany (540p)
+#EXTINF:-1 tvg-id="QVCZWEI.de" group-title="Germany",QVC 2 Germany (540p)
 https://qvcde-live.akamaized.net/hls/live/2097104/qps/master.m3u8
 #EXTINF:-1 tvg-id="QVC.de" group-title="Germany",QVC Germany (720p)
 https://qvcde-live.akamaized.net/hls/live/2097104/qvc/master.m3u8
@@ -3468,11 +3468,11 @@ https://58bd5b7a98e04.streamlock.net/medienasa-live/mp4:ran1_high/playlist.m3u8
 https://jmp2.uk/plu-638f2bc7bc363100072f02dd.m3u8
 #EXTINF:-1 group-title="Germany",Rawhide Tausend Meilen Staub
 https://jmp2.uk/plu-638f2983dcd9100008c2374d.m3u8
-#EXTINF:-1 tvg-id="rbbFernsehen.de@Berlin" group-title="Germany",RBB Berlin (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="rbbBerlin.de" group-title="Germany",RBB Berlin (1080p) [Geo-blocked]
 https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/index.m3u8
-#EXTINF:-1 tvg-id="RBBBerlin.de" tvg-name="RBB Berlin" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Rbb_Fernsehen_Logo_2017.08.svg/500px-Rbb_Fernsehen_Logo_2017.08.svg.png" tvg-country="DE" group-title="Germany",RBB Berlin Ⓖ
+#EXTINF:-1 tvg-id="rbbBerlin.de" tvg-name="RBB Berlin" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Rbb_Fernsehen_Logo_2017.08.svg/500px-Rbb_Fernsehen_Logo_2017.08.svg.png" tvg-country="DE" group-title="Germany",RBB Berlin Ⓖ
 https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/master.m3u8
-#EXTINF:-1 tvg-id="rbbFernsehen.de@Brandenburg" group-title="Germany",RBB Brandenburg (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="rbbBrandenburg.de" group-title="Germany",RBB Brandenburg (1080p) [Geo-blocked]
 https://rbb-hls-brandenburg.akamaized.net/hls/live/2017825/rbb_brandenburg/master.m3u8
 #EXTINF:-1 tvg-id="RBW.de@SD" group-title="Germany",RBW (1080p)
 http://58bd5b7a98e04.streamlock.net/medienasa-live/rbw_high/playlist.m3u8
@@ -3494,7 +3494,7 @@ https://regiotv-s.iptv-playoutcenter.de/regiotv-s/regiotv-s.stream_1/playlist.m3
 http://58bd5b7a98e04.streamlock.net/medienasa-live/RFH_high/playlist.m3u8
 #EXTINF:-1 tvg-id="RFH.de@SD" group-title="Germany",RFH (1080p)
 https://h056.video-stream-hosting.de/medienasa-live/_definst_/mp4:RFH_high/index.m3u8
-#EXTINF:-1 tvg-id="RFO.de@SD" group-title="Germany",RFO (1080p)
+#EXTINF:-1 tvg-id="RFO.de" group-title="Germany",RFO (1080p)
 https://stream01.stream.welocal.world/stream/fhd-rfo_66876/ngrp:stream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="RiC.de" group-title="Germany",RiC
 https://rictv.iptv-playoutcenter.de/rictv/rictv-web/chunks.m3u8
@@ -3502,7 +3502,7 @@ https://rictv.iptv-playoutcenter.de/rictv/rictv-web/chunks.m3u8
 https://rictv.iptv-playoutcenter.de/rictv/rictv-web/playlist.m3u8
 #EXTINF:-1 group-title="Germany",RoboCop
 https://jmp2.uk/plu-6628e513cee0d90008639b46.m3u8
-#EXTINF:-1 tvg-id="RockAntenne.de@SD" group-title="Germany",Rock Antenne [Not 24/7]
+#EXTINF:-1 tvg-id="RockAntenne.de" group-title="Germany",Rock Antenne [Not 24/7]
 https://stream.rockantenne.de/rockantenne/stream/mp3
 #EXTINF:-1 tvg-id="RocklandTV.de@SD" group-title="Germany",Rockland TV (480p) [Not 24/7]
 https://live.creacast.com/rockland-radio/smil:rockland-radio.smil/playlist.m3u8
@@ -3529,7 +3529,7 @@ https://saarland2.iptv-playoutcenter.de/saarland2/saarland2.stream_2/playlist.m3
 https://jmp2.uk/plu-622f40c901d4b70007ad7609.m3u8
 #EXTINF:-1 tvg-id="SachsenEins.de@SD" group-title="Germany",Sachsen Eins (1080p)
 https://sachsen1.iptv-playoutcenter.de/sachsen1/sachsen1.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="SalveTV.de@SD" group-title="Germany",Salve TV (720p)
+#EXTINF:-1 tvg-id="salvetv.de" group-title="Germany",Salve TV (720p)
 https://58de7a369a9c4.streamlock.net/salvetv/ngrp:stream_720p_web/playlist.m3u8
 #EXTINF:-1 group-title="Germany",Saving Hope
 https://jmp2.uk/plu-666fe4768768aa0008c31ddf.m3u8
@@ -3547,7 +3547,7 @@ https://jmp2.uk/plu-69b14863dd687227e1e4b6b2.m3u8
 https://h056.video-stream-hosting.de/easycast7-live/_definst_/mp4:livestreamhd20/playlist.m3u8?ref=
 #EXTINF:-1 tvg-id="SenderNeuJerusalem.de@SD" group-title="Germany",Sender Neu Jerusalem (576p)
 https://bild-und-ton.stream/snj-de/snj-de.smil/.m3u8
-#EXTINF:-1 tvg-id="Sonnenklar.TV.de" group-title="Germany",Sonnenklar TV (1080p)
+#EXTINF:-1 tvg-id="sonnenklarTV.de" group-title="Germany",Sonnenklar TV (1080p)
 http://euvia.cdn.ses-ps.com/HLS-Live/index.m3u8
 #EXTINF:-1 tvg-id="SonusFM.de@SD" group-title="Germany",Sonus FM TV (1080p) [Not 24/7]
 http://www.sonus.fm:1935/public/stream_source/playlist.m3u8
@@ -3575,13 +3575,13 @@ https://jmp2.uk/plu-646b150a15939400089e2702.m3u8
 https://jmp2.uk/plu-646b1438e94c3800082a8cff.m3u8
 #EXTINF:-1 tvg-id="SpaceLivepoweredbysen.uk@SD" group-title="Germany",Space Live (720p)
 https://jmp2.uk/plu-69a554497ed3b3fff0b9ca80.m3u8
-#EXTINF:-1 tvg-id="CuriosityChannel.de@SD" group-title="Germany",SPIEGEL TV (720p)
+#EXTINF:-1 tvg-id="CuriosityChannel.de" group-title="Germany",SPIEGEL TV (720p)
 https://jmp2.uk/plu-6576c20fb3801200084786c9.m3u8
 #EXTINF:-1 group-title="Germany",SPIEGEL TV Konflikte
 https://jmp2.uk/plu-65b9268fc798e800085add89.m3u8
 #EXTINF:-1 tvg-id="SpongeBobSchwammkopf.de@DACH" group-title="Germany",SpongeBob Schwammkopf (720p)
 https://jmp2.uk/plu-5d00e8adaab96b5635b2a005.m3u8
-#EXTINF:-1 tvg-id="SRFernsehen.de@SD" group-title="Germany",SR Fernsehen (720p)
+#EXTINF:-1 tvg-id="SRFernsehen.de" group-title="Germany",SR Fernsehen (720p)
 https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8
 #EXTINF:-1 tvg-id="SRF.de@SD" group-title="Germany",SRF (1080p)
 https://58de7a369a9c4.streamlock.net/srf/stream_720p/playlist.m3u8
@@ -3611,7 +3611,7 @@ https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8
 https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
 #EXTINF:-1 tvg-id="TakeshisCastle.de@DACH" group-title="Germany",Takeshi's Castle
 https://jmp2.uk/plu-6054a9f4bc8a5f000771504c.m3u8
-#EXTINF:-1 tvg-id="Tele.5.de" group-title="Germany",TELE 5 (576p)
+#EXTINF:-1 tvg-id="Tele5.de" group-title="Germany",TELE 5 (576p)
 https://s6.hopslan.com/tele5X/index.m3u8
 #EXTINF:-1 group-title="Germany",Telenovela ZDF
 https://jmp2.uk/plu-5cb5d043a461406ffe3fb2de.m3u8
@@ -3657,11 +3657,11 @@ https://jmp2.uk/plu-5d6792bd6be2998ad0ccce30.m3u8
 https://travelxp-travelxp-2-de.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TVBozsikeHamburgHD.de@HD" group-title="Germany",TV Bozsike Hamburg HD (1080p)
 https://rtmp.radiobozsike.com/hls/stream1.m3u8
-#EXTINF:-1 tvg-id="TVIngolstadt.de@SD" group-title="Germany",TV Ingolstadt (1080p)
+#EXTINF:-1 tvg-id="tvingolstadt.de" group-title="Germany",TV Ingolstadt (1080p)
 https://stream01.welocal.stream/stream/fhd-tvingolstadt_44349/ngrp:stream_all/playlist.m3u8
-#EXTINF:-1 tvg-id="TVMainfranken.de@SD" group-title="Germany",TV Mainfranken (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="TVMainfranken.de" group-title="Germany",TV Mainfranken (1080p) [Not 24/7]
 https://tvtouringw.iptv-playoutcenter.de/tvtouringw/tvtouringw.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="TVOberfranken.de@SD" group-title="Germany",TV Oberfranken (TVO) (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="TVOberfranken.de" group-title="Germany",TV Oberfranken (TVO) (1080p) [Not 24/7]
 https://tvoberfranken.iptv-playoutcenter.de/tvoberfranken/tvoberfranken.stream_1/playlist.m3u8
 #EXTINF:-1 tvg-id="TV38SudostNiedersachen.de@SD" group-title="Germany",TV38 Südost-Niedersachen (1080p)
 https://h057.video-stream-hosting.de/tv38-live/_definst_/smil:livestream.smil/playlist.m3u8?ref=
@@ -3685,7 +3685,7 @@ https://amg00056-amg00056c7-rakuten-de-3245.playouts.now.amagi.tv/playlist.m3u8
 https://amg00056-amg00056c15-rakuten-it-3241.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Germany",Vier Frauen und ein Todesfall
 https://jmp2.uk/plu-69b0160da9b840a456a11b4a.m3u8
-#EXTINF:-1 tvg-id="VolksmusikTV.de@SD" group-title="Germany",Volksmusik TV (1080p)
+#EXTINF:-1 tvg-id="VolksmusikTV.de" group-title="Germany",Volksmusik TV (1080p)
 https://vmtv.iptv-playoutcenter.de/vmtv/vmtv1/playlist.m3u8
 #EXTINF:-1 tvg-id="VOX.de" group-title="Germany",VOX
 https://dash4.antik.sk/live/test_vox_tizen/playlist.m3u8
@@ -3709,7 +3709,7 @@ https://wdrlokalzeit.akamaized.net/hls/live/2018024-b/wdrlz_duisburg/master.m3u8
 https://wdrlokalzeit.akamaized.net/hls/live/2018023-b/wdrlz_duesseldorf/master.m3u8
 #EXTINF:-1 tvg-id="WDRFernsehen.de@Essen" group-title="Germany",WDR Fernsehen Essen (720p) [Geo-blocked]
 https://wdrlokalzeit.akamaized.net/hls/live/2018027-b/wdrlz_essen/master.m3u8
-#EXTINF:-1 tvg-id="WDRFernsehen.de@Koln" group-title="Germany",WDR Fernsehen Köln (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="WDRFernsehenK&#xF6;ln.de" group-title="Germany",WDR Fernsehen Köln (720p) [Geo-blocked]
 https://wdrlokalzeit.akamaized.net/hls/live/2023550-b/wdrlz_koeln/master.m3u8
 #EXTINF:-1 tvg-id="WDRFernsehen.de@Munster" group-title="Germany",WDR Fernsehen Münster (720p) [Geo-blocked]
 https://wdrlokalzeit.akamaized.net/hls/live/2018025-b/wdrlz_muensterland/master.m3u8
@@ -3721,7 +3721,7 @@ https://wdrlokalzeit.akamaized.net/hls/live/2018028-b/wdrlz_wuppertal/master.m3u
 https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="WELT.de" tvg-name="Welt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Welt_TV_Logo_2016.svg/500px-Welt_TV_Logo_2016.svg.png" tvg-country="DE" group-title="Germany",Welt
 https://w-live2weltcms.akamaized.net/hls/live/2041019/Welt-LivePGM/index.m3u8
-#EXTINF:-1 tvg-id="Welt.der.Wunder.TV.de" group-title="Germany",Welt der Wunder TV (576p)
+#EXTINF:-1 tvg-id="WeltderWunder.de" group-title="Germany",Welt der Wunder TV (576p)
 https://wdw.iptv-playoutcenter.de/wdw/wdw1/playlist.m3u8
 #EXTINF:-1 group-title="Germany",Wicked Tuna
 https://jmp2.uk/plu-65253d66c52b3600083d8dd2.m3u8
@@ -3729,7 +3729,7 @@ https://jmp2.uk/plu-65253d66c52b3600083d8dd2.m3u8
 https://amg00353-amg00353c28-rakuten-us-4895.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Germany",Will&Grace (720p)
 https://jmp2.uk/plu-697a0577f9c3aa5a215a4ef8.m3u8
-#EXTINF:-1 tvg-id="WorldofFreesports.de@SD" group-title="Germany",World of Freesports (1080p)
+#EXTINF:-1 tvg-id="WorldofFreesports.de" group-title="Germany",World of Freesports (1080p)
 https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="WorldPokerTour.us@Germany" group-title="Germany",World Poker Tour
 https://jmp2.uk/plu-5ad9b7aae738977e2c312132.m3u8
@@ -3751,17 +3751,17 @@ http://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8
 https://zdf-hls-17.akamaized.net/hls/live/2016500/de/high/master.m3u8
 #EXTINF:-1 tvg-id="ZDFinfo.de" tvg-name="ZDFinfo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/ZDFinfo_2011.svg/500px-ZDFinfo_2011.svg.png" tvg-country="DE" group-title="Germany",ZDFinfo Ⓖ
 https://zdf-hls-17.akamaized.net/hls/live/2016500/de/veryhigh/master.m3u8
-#EXTINF:-1 tvg-id="ZDFneo.de" group-title="Germany",ZDFneo
+#EXTINF:-1 tvg-id="zdf_neo.de" group-title="Germany",ZDFneo
 http://178.27.12.3:9981/stream/channelid/1351813628?profile=pass
-#EXTINF:-1 tvg-id="ZDFneo.de" group-title="Germany",ZDFneo (720p)
+#EXTINF:-1 tvg-id="zdf_neo.de" group-title="Germany",ZDFneo (720p)
 http://5.180.164.197:8080/ZDFNEO/index.m3u8
-#EXTINF:-1 tvg-id="ZDFneo.de" group-title="Germany",ZDFneo (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="zdf_neo.de" group-title="Germany",ZDFneo (720p) [Geo-blocked]
 https://zdf-hls-16.akamaized.net/hls/live/2016499/de/high/master.m3u8
-#EXTINF:-1 tvg-id="ZDFneo.de" tvg-name="ZDFneo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/ZDFneo2017_Logo.svg/500px-ZDFneo2017_Logo.svg.png" tvg-country="DE" group-title="Germany",ZDFneo Ⓖ
+#EXTINF:-1 tvg-id="zdf_neo.de" tvg-name="ZDFneo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/ZDFneo2017_Logo.svg/500px-ZDFneo2017_Logo.svg.png" tvg-country="DE" group-title="Germany",ZDFneo Ⓖ
 https://zdf-hls-16.akamaized.net/hls/live/2016499/de/veryhigh/master.m3u8
 #EXTINF:-1 tvg-id="ZeeOne.uk@German" group-title="Germany",Zee One German (720p)
 https://e4955b54.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVPbmVfSExT/playlist.m3u8
-#EXTINF:-1 tvg-id="ZweiMusicTelevision.de@SD" group-title="Germany",Zwei Music Television
+#EXTINF:-1 tvg-id="ZWEIMUSICTELEVISION.de" group-title="Germany",Zwei Music Television
 https://zweiapp.b-cdn.net/1080p/index.m3u8
 #EXTINF:-1 tvg-id="4E.gr" group-title="Greece",4E
 http://eu2.tv4e.gr:1935/live/myStream.sdp/playlist.m3u8
@@ -8124,7 +8124,7 @@ https://beaece44.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 https://amg00735-amg00735c57-rakuten-de-10677.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00735-videosolutionsagfast-wedotvauta-rakutende/cb553d1e726c678e9cd43d67d3ef42a0df2416fc087a8d6933fb4b926bc10f41f4e2a581b212bb785d9914ce1c553f080132c0099c3a0bc6da73b6512d6c6021c9c3ed64d89d1b17b2c8797368e62c4119e10f11d93b53309dbb1858dd68ec2b005ebb0d6f577fdcec0fac6b5ac58402967a7c82fc8e68312f5e56cd543fa29a7c9b1f0f5d65e94693d1605aa34f1abbd31c9df63d81b2a13ebedf52bbc33eabe7b5c98c50d7acad5b3ef4ac466f6f236f8a816ed1b835750fce1b5bcd2552213354fcac85f74f76ee2d250ca9b29fe635ad50a6fd540358406cb1d865a44989e5902bf9691a80e7d6fa575336b4c1145626b2f6a19dc1d352d742d6adf3d47f7098b94136178925f92c2f2a9ff4cf54d5954ed69b2c87bd651863808353c1cce6daa1e0c40abb20c9ccfbd76c16172d5442a054b09f6bd4319229fc975d712e202ecabb5bc094d65734102dd7d6249b797c8cd5808dd01935b0163c5fe665cb52062ced3a686eea24fdda11638b2f06807751d65737894ef9f81cfda8d5e00c58e48e91a29ebd7f4ba5b486210eed8f29b009af85251fe39768f8/106/426x240_611520/index.m3u8
 #EXTINF:-1 tvg-id="WorldBilliards.pl@SD" group-title="Poland",World Billiards TV
 https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BilliardsTV/playlist.m3u8
-#EXTINF:-1 tvg-id="WorldofFreesports.de@Poland" group-title="Poland",World of Freesports (1080p)
+#EXTINF:-1 tvg-id="WorldofFreesports.de" group-title="Poland",World of Freesports (1080p)
 https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-mainstreammediafreesportsintl-rakuten/CDN/master.m3u8
 #EXTINF:-1 tvg-id="WorldPokerTour.us@Poland" group-title="Poland",World Poker Tour (1080p)
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/playlist.m3u8?ads.xumo_channelId=88883102
@@ -10287,9 +10287,9 @@ https://sevas.1tvcrimea.ru/legendarniy24.m3u8
 https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_LENTVSD/variant.m3u8
 #EXTINF:-1 tvg-id="&#x420;&#x43E;&#x441;&#x441;&#x438;&#x44F;24.ru" group-title="Russia",ЛенТВ24
 https://player.smotrim.ru/iframe/stream/live_id/3e95d201-f87d-4ac1-8897-db2c66bb9657
-#EXTINF:-1 tvg-id="Знаєм.24.[UA-UA].ua" group-title="Russia",Луганск 24
+#EXTINF:-1 tvg-id="24.канал.[UA-UA].ua" group-title="Russia",Луганск 24
 https://streaming.televizor-24-tochka.ru/live/29.m3u8
-#EXTINF:-1 tvg-id="Знаєм.24.[UA-UA].ua" tvg-name="Луганск 24" tvg-logo="https://i.imgur.com/YnLFQnt.png" tvg-country="RU" group-title="Russia",Луганск 24
+#EXTINF:-1 tvg-id="24.канал.[UA-UA].ua" tvg-name="Луганск 24" tvg-logo="https://i.imgur.com/YnLFQnt.png" tvg-country="RU" group-title="Russia",Луганск 24
 https://tv.gtrklnr.ru/hls/Lugansk24.m3u8
 #EXTINF:-1 tvg-id="Magnat.ru@SD" group-title="Russia",Магнат ТВ (1080p)
 https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8
@@ -11487,9 +11487,9 @@ https://dash3.antik.sk/live/test_haha_tv/playlist.m3u8
 https://dash4.antik.sk/live/test_hr_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="Jednotka.HD.sk" group-title="Slovakia",Jednotka
 http://88.212.15.50/live/test_jednotka_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="kabel.eins.de" group-title="Slovakia",kabel eins
+#EXTINF:-1 tvg-id="KabelEins.de" group-title="Slovakia",kabel eins
 https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="KIKA.de" group-title="Slovakia",KiKA HD
+#EXTINF:-1 tvg-id="KiKA.de" group-title="Slovakia",KiKA HD
 https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
 #EXTINF:-1 tvg-name="Klasik" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/markiza-sk.png" tvg-country="SK" group-title="Slovakia",Klasik
 https://cdnsk003.panaccess.com/local/Markiza_Klasik/index.m3u8
@@ -11531,7 +11531,7 @@ https://dash2.antik.sk/live/test_rbb_tizen/playlist.m3u8
 https://dash2.antik.sk/live/test_regio_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RegioTV.sk@SD" group-title="Slovakia",Régió TV (406p)
 http://tv.geniusnet.sk:8081/regiotv/pl.m3u8
-#EXTINF:-1 tvg-id="SAT.1.Gold.de" group-title="Slovakia",SAT.1 Gold (576p)
+#EXTINF:-1 tvg-id="SAT1GOLD.de" group-title="Slovakia",SAT.1 Gold (576p)
 https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="Senzi.sk" group-title="Slovakia",Senzi (720p)
 http://lb.streaming.sk/senzi/stream/playlist.m3u8
@@ -13807,7 +13807,7 @@ http://stream.mcquack.net/173/index.m3u8
 http://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="24Kanal.ua@SD" group-title="Ukraine",24 Kanal (720p)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/news24-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="Знаєм.24.[UA-UA].ua" group-title="Ukraine",24 Канал (1080p)
+#EXTINF:-1 tvg-id="24.канал.[UA-UA].ua" group-title="Ukraine",24 Канал (1080p)
 https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="36,6.ua" group-title="Ukraine",36.6 TV
 https://dash2.antik.sk/live/test_tridsatsest_hd_atktv/playlist.m3u8
@@ -13925,7 +13925,7 @@ http://stream.mcquack.net/287/index.m3u8
 #EXTINF:-1 tvg-id="Fauna.ua" group-title="Ukraine",Fauna (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/401/index.m3u8
-#EXTINF:-1 tvg-id="FILMUA.Live.[UA-UA].ua" group-title="Ukraine",FilmUA Live
+#EXTINF:-1 tvg-id="FILMUA.Live.[UA-RU].ua" group-title="Ukraine",FilmUA Live
 https://dash2.antik.sk/live/test_film_life_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="FILMUADRAMA.ua" group-title="Ukraine",FilmUADrama
 https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
@@ -13994,7 +13994,7 @@ http://stream.mcquack.net/395/index.m3u8
 #EXTINF:-1 tvg-id="Kino.2.[UA-RU].ua" group-title="Ukraine",Kino 2 (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://stream.mcquack.net/465/index.m3u8
-#EXTINF:-1 tvg-id="KinoLiving.[RU].ua" group-title="Ukraine",Kinoliving (1080p)
+#EXTINF:-1 tvg-id="KinoLiving.Украина.[EU].ua" group-title="Ukraine",Kinoliving (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/445/index.m3u8
 #EXTINF:-1 tvg-id="Kinowood.[UA-RU].ua" group-title="Ukraine",Kinowood (1080p)
@@ -14014,7 +14014,7 @@ https://api-tv.ipnet.ua/api/v1/manifest/1293296300.m3u8
 #EXTINF:-1 tvg-id="Lale.ua" group-title="Ukraine",Lale
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.50/index.m3u8
-#EXTINF:-1 tvg-id="Lux.TV.[UA-RU].ua" group-title="Ukraine",Lux TV (1080p)
+#EXTINF:-1 tvg-id="Lux.TV.[UA-UA].ua" group-title="Ukraine",Lux TV (1080p)
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://777905.live.tvstitch.com/stream.m3u8?m=aHR0cHM6Ly9obHMtY2RuMS5keXZ5YXBwLmNvbS9sdXgtdHYvdmlkZW8ubTN1OD90b2tlbj1leUpoYkdjaU9pSklVekkxTmlJc0luUjVjQ0k2SWtwWFZDSjkuZXlKamFHRnVibVZzWDJsa0lqbzBNekVzSW1Ob1lXNXVaV3hmYm1GdFpTSTZJa3hWV0NCVVZpSXNJbWx3SWpvaU1UYzRMakV6Tmk0ME1pNHlNakFpTENKamIzVnVkSEo1SWpvaVZXdHlZV2x1WlNJc0luVnpaWEpmYVdRaU9tNTFiR3dzSW5WelpYSmZjR2h2Ym1VaU9tNTFiR3dzSW5WelpYSmZjbTlzWlhNaU9sdGRMQ0p3Y205bWFXeGxYMmxrSWpwdWRXeHNMQ0p6WlhOemFXOXVYMmxrSWpvaU56ZGpabVUzTkdJdE1USmtaQzAwTTJSbExXSmtNVGt0WVRKaFptUmtabUUwT0RWaElpd2laVzUyYVhKdmJtMWxiblFpT2lKd2NtOWtkV04wYVc5dUlpd2ljR3hoZEdadmNtMGlPaUpFWlhOcmRHOXdJaXdpZFhObGNsOWhaMlZ1ZENJNklrMXZlbWxzYkdGY0x6VXVNQ0FvVjJsdVpHOTNjeUJPVkNBeE1DNHdPeUJYYVc0Mk5Ec2dlRFkwS1NCQmNIQnNaVmRsWWt0cGRGd3ZOVE0zTGpNMklDaExTRlJOVEN3Z2JHbHJaU0JIWldOcmJ5a2dRMmh5YjIxbFhDOHhOVEl1TUM0d0xqQWdVMkZtWVhKcFhDODFNemN1TXpZaUxDSmxlSEFpT2pFM09EZ3hOekk0TnpOOS5GV2NmZDBhOV93dEVONmozWS1GaFNFYzFjbV9uamh1VVZmWjhiZzVLcG84&channel=431
@@ -14031,9 +14031,9 @@ http://158.101.222.193:88/georgia_play.php?id=m1
 http://stream.mcquack.net/330/index.m3u8
 #EXTINF:-1 tvg-id="MaincastCybersport.ua@SD" group-title="Ukraine",Maincast Cybersport (1080p)
 http://stream.mcquack.net/487/index.m3u8
-#EXTINF:-1 tvg-id="Maincast.Sport.[UA-UA].ua" group-title="Ukraine",Maincast Sport
+#EXTINF:-1 tvg-id="Maincast.Sport.[UA-RU].ua" group-title="Ukraine",Maincast Sport
 srt://87.245.216.208:5001
-#EXTINF:-1 tvg-id="Maincast.Sport.[UA-UA].ua" group-title="Ukraine",Maincast Sport (1080p)
+#EXTINF:-1 tvg-id="Maincast.Sport.[UA-RU].ua" group-title="Ukraine",Maincast Sport (1080p)
 http://stream.mcquack.net/490/index.m3u8
 #EXTINF:-1 tvg-id="MasonTV.ua@SD" group-title="Ukraine",Mason TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -14044,7 +14044,7 @@ http://stream.mcquack.net/325/index.m3u8
 http://dtv.vol.net.ua/MEGA_HD/index.m3u8
 #EXTINF:-1 tvg-id="Mega.ua" group-title="Ukraine",Mega (720p)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="Megogo.Music.[UA-UA].ua" group-title="Ukraine",Megogo Music
+#EXTINF:-1 tvg-id="Megogo.Music.[UA-RU].ua" group-title="Ukraine",Megogo Music
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.2.214/index.m3u8
 #EXTINF:-1 tvg-id="MEGOGOSport.ua@SD" group-title="Ukraine",MEGOGO Sport (1080p)
@@ -14133,7 +14133,7 @@ http://stream.mcquack.net/397/index.m3u8
 https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="Raz1.[UA-UA].ua" group-title="Ukraine",RAZ 1 (1080p)
 http://stream.mcquack.net/463/index.m3u8
-#EXTINF:-1 tvg-id="Raz2.[UA-RU].ua" group-title="Ukraine",RAZ 2 (1080p)
+#EXTINF:-1 tvg-id="Raz2.[UA-UA].ua" group-title="Ukraine",RAZ 2 (1080p)
 http://stream.mcquack.net/464/index.m3u8
 #EXTINF:-1 tvg-id="Raz3.[UA-RU].ua" group-title="Ukraine",RAZ 3 (720p)
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
@@ -14148,7 +14148,7 @@ https://dash2.antik.sk/live/test_rybalka_tv_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="SaltTV.ua@SD" group-title="Ukraine",Salt TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://stream.mcquack.net/398/index.m3u8
-#EXTINF:-1 tvg-id="Setanta.Sports.Ukraine.(на.укр.).[EU].ua" group-title="Ukraine",Setanta Sports+ Ukraine (1080p)
+#EXTINF:-1 tvg-id="Setanta.Sports.Ukraine.[EU].ua" group-title="Ukraine",Setanta Sports+ Ukraine (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/390/index.m3u8
 #EXTINF:-1 tvg-id="Simon.ua@SD" group-title="Ukraine",Simon (720p) [Geo-blocked]
@@ -14183,7 +14183,7 @@ http://stream.mcquack.net/212/index.m3u8
 #EXTINF:-1 tvg-id="STB.ua" group-title="Ukraine",STB (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/156/index.m3u8
-#EXTINF:-1 tvg-id="Super+.[UA-RU].ua" group-title="Ukraine",Super+ (360p)
+#EXTINF:-1 tvg-id="Super+.[UA-UA].ua" group-title="Ukraine",Super+ (360p)
 http://dtv.vol.net.ua/super_plus/index.m3u8
 #EXTINF:-1 tvg-id="SuspilneSport.ua" tvg-name="Suspilne Sport" tvg-logo="https://i.imgur.com/16IhU0M.png" tvg-country="UA" group-title="Ukraine",Suspilne Sport
 http://cdnua05.hls.tv/934/hls/8743361621b245838bee193c9ec28322/4856/stream.m3u8
@@ -14228,7 +14228,7 @@ https://pravdatytkyiv.cdn-01.cosmonova.net.ua/hls/pradva-tut-ildana_ua_hi/index.
 http://stream.mcquack.net/357/index.m3u8
 #EXTINF:-1 tvg-id="Rivne1.ua@SD" group-title="Ukraine",TV Rivne 1 (720p)
 https://cdn1.live-tv.cloud/rivne1/rivne1-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="ТНТ4.(+4).[RU].ua" group-title="Ukraine",TV-4 (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="ТНТ4.(+7).[RU].ua" group-title="Ukraine",TV-4 (720p) [Geo-blocked]
 https://vs2126.vcdn.biz/c27a63fda28be51f87a7d0046de1f4b8_megogo/live/hls/b/700_2490/u_sid/0/o/71044361/rsid/393818da-edd4-44bd-b2db-4ebf226abd3d/u_uid/0/u_vod/1/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/5.63.189.224*asn/u_did/web_0voqy4czLIxD4iwJZ0z0GctEMa9GIH7A/type.live/playlist.m3u8
 #EXTINF:-1 tvg-id="TV7Plus.ua@SD" group-title="Ukraine",TV7+
 https://tv7plus.com/hls/tv7_site.m3u8
@@ -14301,7 +14301,7 @@ https://stream.ztv.zp.ua/hls/live.m3u8
 #EXTINF:-1 tvg-id="Zoom.ua" group-title="Ukraine",Zoom (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://stream.mcquack.net/327/index.m3u8
-#EXTINF:-1 tvg-id="Viva.Latino.[UA-RU].ua" group-title="Ukraine",¡Viva Latino! (1080p)
+#EXTINF:-1 tvg-id="Viva.Latino.[UA-UA].ua" group-title="Ukraine",¡Viva Latino! (1080p)
 http://stream.mcquack.net/285/index.m3u8
 #EXTINF:-1 tvg-id="BaltaTV.ua@SD" group-title="Ukraine",Балта ТВ (768p)
 http://194.50.51.34/playlist.m3u8
@@ -14326,7 +14326,7 @@ http://91.194.79.46:8081/stream2/channel2/playlist.m3u8
 #EXTINF:-1 tvg-id="Pravdatut.ua" group-title="Ukraine",ПравдаТУТ (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:97.0) Gecko/20100101 Firefox/97.0
 https://pravdatytkievshina.cdn-02.cosmonova.net.ua/hls/pravdatytkievshina_ua.m3u8
-#EXTINF:-1 tvg-id="Матч!.Футбол.1.HD.[RU].ua" group-title="Ukraine",СК1 Житомир
+#EXTINF:-1 tvg-id="Россия.1.[RU].ua" group-title="Ukraine",СК1 Житомир
 http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="SuspilneKropyvnytskyi.ua" tvg-name="Суспільне Kropyvnytskyi" tvg-logo="https://i.imgur.com/zzYJr87.png" tvg-country="UA" group-title="Ukraine",Суспільне Kropyvnytskyi
 http://cdnua05.hls.tv/650/hls/f62d71219200da4130d13b21d23fb23c/4788/stream.m3u8
