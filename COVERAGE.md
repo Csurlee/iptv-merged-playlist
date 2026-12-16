@@ -1,6 +1,6 @@
 # EPG coverage
 
-Built 2026-12-14 21:40 UTC. **2075 of 7739 playlist entries (26.8%)** have guide data; 1349 guide channels, 154394 programmes, 7 days ahead.
+Built 2026-12-16 01:07 UTC. **2460 of 7739 playlist entries (31.8%)** have guide data; 1396 guide channels, 182992 programmes, 7 days ahead.
 
 | Country | Entries | With guide | % |
 |---|---:|---:|---:|
@@ -40,7 +40,7 @@ Built 2026-12-14 21:40 UTC. **2075 of 7739 playlist entries (26.8%)** have guide
 | Poland | 226 | 123 | 54% |
 | Portugal | 68 | 42 | 62% |
 | Romania | 175 | 94 | 54% |
-| Russia | 1249 | 7 | 1% |
+| Russia | 1249 | 391 | 31% |
 | San Marino | 2 | 0 | 0% |
 | Serbia | 59 | 51 | 86% |
 | Slovakia | 117 | 35 | 30% |
@@ -49,7 +49,7 @@ Built 2026-12-14 21:40 UTC. **2075 of 7739 playlist entries (26.8%)** have guide
 | Sweden | 247 | 15 | 6% |
 | Switzerland | 38 | 22 | 58% |
 | Turkey | 242 | 89 | 37% |
-| Ukraine | 239 | 155 | 65% |
+| Ukraine | 239 | 156 | 65% |
 | United Kingdom | 850 | 269 | 32% |
 
 Sources that failed to download this run: cy, ee, ie, mc, md, sk
