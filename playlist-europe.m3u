@@ -4005,8 +4005,6 @@ https://cloudfront44.lexanetwork.com:1344/freerelay/16tv.sdp/playlist.m3u8
 https://budapest-cache-1.antik.sk/live/jazzy/index.m3u8
 #EXTINF:-1 tvg-id="AlfoldTV.hu@SD" group-title="Hungary",Alföld TV (1080p)
 https://cloudfront41.lexanetwork.com:1344/relay01/livestream006.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="AMC.hu" tvg-name="AMC" tvg-country="HU" group-title="Hungary",AMC Ⓖ
-http://141.94.193.53:80/AMC_HD/index.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.hu" group-title="Hungary",Animal Planet
 http://88.212.7.14/live/animal_hun/index.m3u8
 #EXTINF:-1 tvg-id="ApostolTV.hu" group-title="Hungary",Apostol TV (576p)
@@ -4016,54 +4014,24 @@ http://88.212.7.14/live/arena4/index.m3u8
 #EXTINF:-1 tvg-id="ATV.hu" group-title="Hungary",ATV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_atv_hungary_1200_atk/playlist.m3u8
-#EXTINF:-1 tvg-id="ATV.hu" tvg-name="ATV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Atv_logo_2018.png/250px-Atv_logo_2018.png" tvg-country="HU" group-title="Hungary",ATV
-http://141.94.193.53:80/ATV_HD/index.m3u8
-#EXTINF:-1 tvg-id="ATV.hu" group-title="Hungary",ATV (160p)
-https://streamservers.atv.hu/atvlive/atvstream_1_aac/playlist.m3u8
-#EXTINF:-1 tvg-id="ATV.hu" group-title="Hungary",ATV (360p) [Not 24/7]
-https://stream.atv.hu/atvlive/atvstream_2_aac/playlist.m3u8
 #EXTINF:-1 tvg-id="ATVSpirit.hu" group-title="Hungary",ATV Spirit
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_atv_spirit/playlist.m3u8
-#EXTINF:-1 tvg-id="ATVSpirit.hu" group-title="Hungary",ATV Spirit (360p)
-https://streamservers.atv.hu/atvliveedge/_definst_/atvstream_2_aac/playlist.m3u8
 #EXTINF:-1 tvg-id="AXNCrime.us@SD" group-title="Hungary",AXN Crime
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/viasat_film/index.m3u8
-#EXTINF:-1 tvg-id="AXNSpin.hu@SD" group-title="Hungary",AXN Spin
-#EXTVLCOPT:http-referrer=https://cool-tv.net/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
-https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8
-#EXTINF:-1 tvg-id="AXNSpin.hu@Poland" group-title="Hungary",AXN Spin Poland
-#EXTVLCOPT:http-referrer=https://ritsatv.ru/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-https://polska.hach.workers.dev/14847.m3u8
 #EXTINF:-1 tvg-id="BajaiTV.hu@SD" group-title="Hungary",Bajai TV (720p)
 https://cloudfront41.lexanetwork.com:1344/relay01/livestream002.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="BalatonTV.hu@SD" group-title="Hungary",Balaton TV (432p)
 https://stream.iptvservice.eu/hls/balatontv.m3u8
 #EXTINF:-1 tvg-id="BartokRadio.hu" tvg-name="Bartók Rádió" tvg-country="HU" group-title="Hungary",Bartók Rádió
 https://budapest-cache-1.antik.sk/live/bartok_radio/index.m3u8
-#EXTINF:-1 tvg-id="BerenteTV.hu@SD" group-title="Hungary",Berente TV (1080p)
-https://stream.streaming4u.hu/BerenteTV/index.m3u8
 #EXTINF:-1 tvg-id="BudapestEuropaTelevizio.hu@SD" group-title="Hungary",Budapest Európa Televízió (576p)
 https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="BTV.hu@SD" group-title="Hungary",Bábolnai TV (360p)
-https://cloudfront44.lexanetwork.com:1344/freerelay/babolnatv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="CityTV.hu@SD" group-title="Hungary",City TV
 https://citytv.hu/playlist.m3u8
-#EXTINF:-1 tvg-id="Cool.hu" tvg-name="Cool" tvg-country="HU" group-title="Hungary",Cool
-http://141.94.193.53:80/Cool_HD/index.m3u8
-#EXTINF:-1 tvg-id="CsurgoTV.hu@SD" group-title="Hungary",Csurgo TV (720p)
-https://cstv.medialivecdn.hu/csurgotv/27725804dc13aa23b3970414524d2dbf.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="CsurgoTV.hu@SD" group-title="Hungary",Csurgó TV (720p)
-http://79.120.178.90:1935/csurgotv/csurgolive/playlist.m3u8
-#EXTINF:-1 tvg-id="CsurgoTV.hu@SD" group-title="Hungary",Csurgó TV (720p)
-https://5cd03f21c7193.streamlock.net/csurgotv/csurgolive/playlist.m3u8
 #EXTINF:-1 tvg-id="DankoRadio.hu" tvg-name="Dankó Rádió" tvg-country="HU" group-title="Hungary",Dankó Rádió
 https://icast.connectmedia.hu/4747/mr7.aac
-#EXTINF:-1 tvg-id="DaruTV.hu@SD" group-title="Hungary",Daru TV (720p)
-https://5cd03f21c7193.streamlock.net/darutv/darutvlive/playlist.m3u8
 #EXTINF:-1 tvg-id="Dikh.TV.hu" group-title="Hungary",Dikh TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/dikh/index.m3u8
@@ -4074,299 +4042,45 @@ http://88.212.7.14/live/discovery_hungary/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannel.hu" group-title="Hungary",Disney Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/disney_channel_hun/index.m3u8
-#EXTINF:-1 tvg-id="DSTV.hu@SD" group-title="Hungary",DSTV (720p)
-http://79.120.178.90:1935/dstv/dstvlive/playlist.m3u8
-#EXTINF:-1 tvg-id="DTV.hu@SD" group-title="Hungary",DTV (720p) [Not 24/7]
-http://cloudfront44.lexanetwork.com:1732/hlsrelay003/hls/livestream.sdp.m3u8
 #EXTINF:-1 tvg-id="DTV.hu" tvg-name="DTV" tvg-logo="https://i.imgur.com/YSpqmSO.png" tvg-country="HU" group-title="Hungary",DTV Ⓖ
 https://cloudfront44.lexanetwork.com:1344/relay44_1/livestream002.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Duna.TV.hu" group-title="Hungary",Duna
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/duna_hun/index.m3u8
-#EXTINF:-1 tvg-id="Duna.TV.hu" tvg-name="Duna TV" tvg-logo="https://i.imgur.com/b4RXacY.png" tvg-country="HU" group-title="Hungary",Duna TV Ⓖ
-http://141.94.193.53:80/Duna_HD/index.m3u8
 #EXTINF:-1 tvg-id="DunaWorld.hu" group-title="Hungary",Duna World
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/duna_world_hun/index.m3u8
-#EXTINF:-1 tvg-id="EgykerTV.hu@SD" group-title="Hungary",Elsö Kerület TV (1080p)
-https://iptv01.eurocable.co.hu/EC-EGYKERTVHD/index.m3u8
 #EXTINF:-1 tvg-name="ErdélyTV" tvg-logo="http://kommunikacio.ro/wp-content/uploads/2017/10/erdelytv.png" tvg-country="HU" group-title="Hungary",ErdélyTV Ⓨ
 https://www.youtube.com/channel/UCS5t4xWMT6lIZ9tcPROUd5A/live
-#EXTINF:-1 tvg-id="ESTV.hu@SD" group-title="Hungary",ESTV
-https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE040.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="ESTV.hu@SD" group-title="Hungary",ESTV (420p)
-https://cloudfront44.lexanetwork.com:1344/relay01/HDE032.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="EWTN.hu" tvg-name="EWTN TV" tvg-logo="https://katolikus.tv/wp-content/themes/bonum/img/ewtn-badge.jpg" tvg-country="HU" group-title="Hungary",EWTN TV
 https://hls.iptvservice.eu/hls/ewtn-hd.m3u8
 #EXTINF:-1 tvg-id="EWTNBonumTV.hu@SD" group-title="Hungary",EWTN/Bonum TV
 https://dash2.antik.sk/live/ewtn_bonum/index.m3u8
-#EXTINF:-1 tvg-id="FehervarTV.hu" group-title="Hungary",Fehérvár TV (360p)
-https://cloudfront44.lexanetwork.com:1344/freerelay/fehervartv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="FehervarTV.hu" tvg-name="FehérvárTV" tvg-logo="https://www.fehervartv.hu/css/img/icon-1-2.png" tvg-country="HU" group-title="Hungary",FehérvárTV
 https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE046.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="FEM3.hu" group-title="Hungary",FEM3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_fem3_atktv/playlist.m3u8
-#EXTINF:-1 tvg-id="FEM3.hu" tvg-name="FEM3 (TV2 Klub)" tvg-logo="https://i.imgur.com/AF4Sz8Z.png" tvg-country="HU" group-title="Hungary",FEM3 (TV2 Klub)
-http://88.212.15.17/live/test_fem3_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="Filmcafe.hu" group-title="Hungary",Film Cafe
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/film_cafe/index.m3u8
-#EXTINF:-1 tvg-id="Filmcafe.hu" group-title="Hungary",Film Cafe Romania
-#EXTVLCOPT:http-referrer=https://cool-tv.net/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
-https://atlantida1.aquax1.cfd/cofyfilm/usergendxn8lzrnd.m3u8
 #EXTINF:-1 tvg-id="Film+.hu" group-title="Hungary",Film+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/film_plus_hun_atk/index.m3u8
-#EXTINF:-1 tvg-id="Film+.hu" tvg-name="Film+" tvg-country="HU" group-title="Hungary",Film+
-http://141.94.193.53:80/Film+_HD/index.m3u8
 #EXTINF:-1 tvg-id="Film4.hu" group-title="Hungary",Film4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/film4_hun/index.m3u8
-#EXTINF:-1 tvg-id="Film4.hu" tvg-name="Film4" tvg-country="HU" group-title="Hungary",Film4 Ⓖ
-http://141.94.193.53:80/Film4_HD/index.m3u8
-#EXTINF:-1 tvg-id="FIX.hu" group-title="Hungary",Fix TV (720p) [Not 24/7]
-https://fixhd.tv:8082/fix/1080i/playlist.m3u8
 #EXTINF:-1 tvg-id="FoodNetwork.hu" group-title="Hungary",Food Network
 http://88.212.7.14/live/fn_hungary/index.m3u8
 #EXTINF:-1 tvg-id="Galaxy4.hu" group-title="Hungary",Galaxy4
 https://budapest-cache-1.antik.sk/live/test_galaxy_4_atk_1200/playlist.m3u8
-#EXTINF:-1 tvg-id="Galaxy4.hu" tvg-name="Galaxy4" tvg-country="HU" group-title="Hungary",Galaxy4 Ⓖ
-http://141.94.193.53:80/Galaxy4_HD/index.m3u8
-#EXTINF:-1 tvg-id="GloboTV.hu@SD" group-title="Hungary",Globo TV (720p) [Geo-blocked]
-https://stream.streaming4u.hu/GloboTV/index.m3u8
-#EXTINF:-1 tvg-id="GranTV.hu@SD" group-title="Hungary",Gran TV (720p)
-https://stream.medialive.hu/gran/grantvlive/playlist.m3u8
 #EXTINF:-1 tvg-id="GyongyosiTV.hu" group-title="Hungary",Gyongyosi TV
 https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE043.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="GyongyosiTV.hu" group-title="Hungary",Gyöngyösi TV (576p)
-https://cloudfront41.lexanetwork.com:1344/relay02/livestream005.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="GolyaTV.hu@SD" group-title="Hungary",Gólya TV (480p) [Geo-blocked]
-https://stream.streaming4u.hu/GolyaTV/index.m3u8
-#EXTINF:-1 tvg-id="H!TMusicChannel.hu" group-title="Hungary",H!T Music Channel (480p)
-http://hitmusic.hu/hitmusic.m3u8
-#EXTINF:-1 tvg-id="HalomTV.hu@SD" group-title="Hungary",Halom TV (576i)
-rtmp://212.92.13.108/live/livestream1
-#EXTINF:-1 tvg-id="HangulatTV.hu@SD" group-title="Hungary",Hangulat TV (720p)
-https://iptv01.eurocable.co.hu/EC-HANGULATTV/index.m3u8
-#EXTINF:-1 tvg-id="HegyvidekTV.hu@SD" group-title="Hungary",Hegyvidek TV
-https://iptv02.eurocable.co.hu:15400/EC-HEGYVIDEKTV-FTA/index.m3u8
-#EXTINF:-1 tvg-id="HegyvidekTV.hu@SD" group-title="Hungary",Hegyvidek Tv Budapest (576p) [Not 24/7]
-https://tv.hegyvidek.hu/stream_mpeg.flv
-#EXTINF:-1 tvg-name="Hegyvidék TV (Buda TV)" tvg-logo="https://hegyvidektv.hu/wp-content/uploads/2025/05/BUDATV_logo_picon.png" tvg-country="HU" group-title="Hungary",Hegyvidék TV (Buda TV)
-http://budatv.streaming.aiproduction.hu/playlist.m3u
 #EXTINF:-1 tvg-id="HGTV.hu" group-title="Hungary",HGTV
 http://88.212.7.14/live/hgtv_hun/index.m3u8
 #EXTINF:-1 tvg-id="HISTORY.hu" group-title="Hungary",History
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/history_hun/index.m3u8
-#EXTINF:-1 tvg-id="AMC.hu" group-title="Hungary",HU: AMC
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/72597
-#EXTINF:-1 tvg-id="AnimalPlanet.hu" group-title="Hungary",HU: ANIMAL PLANET
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/50575
-#EXTINF:-1 tvg-id="Arena4.hu" group-title="Hungary",HU: Arena 4
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/280262
-#EXTINF:-1 tvg-id="ATV.hu" group-title="Hungary",HU: ATV
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/7185
-#EXTINF:-1 group-title="Hungary",HU: AXN
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/14968
-#EXTINF:-1 group-title="Hungary",HU: AXN Black
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/14969
-#EXTINF:-1 group-title="Hungary",HU: AXN White
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/14970
-#EXTINF:-1 tvg-id="BajaiTV.hu@SD" group-title="Hungary",HU: Bajai TV
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/299418
-#EXTINF:-1 group-title="Hungary",HU: Balaton Televizio
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/286653
-#EXTINF:-1 group-title="Hungary",HU: Boomerang
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/50616
-#EXTINF:-1 group-title="Hungary",HU: Cartoon Network
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/50590
-#EXTINF:-1 group-title="Hungary",HU: CBS Reality
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/50585
-#EXTINF:-1 group-title="Hungary",HU: Cinemax
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/14994
-#EXTINF:-1 group-title="Hungary",HU: Cinemax 2
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/50607
-#EXTINF:-1 group-title="Hungary",HU: Comedy Central
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/56761
-#EXTINF:-1 group-title="Hungary",HU: Comedy Central Family
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/77771
-#EXTINF:-1 group-title="Hungary",HU: Cool TV
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/47725
-#EXTINF:-1 group-title="Hungary",HU: Da Vinci
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/72621
-#EXTINF:-1 group-title="Hungary",HU: Digi World
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/47733
-#EXTINF:-1 tvg-id="DikhTV.hu@SD" group-title="Hungary",HU: Dikh TV
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/198874
-#EXTINF:-1 group-title="Hungary",HU: Discovery Science
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/72602
-#EXTINF:-1 group-title="Hungary",HU: Discovery World
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/72607
-#EXTINF:-1 tvg-id="DisneyChannel.hu" group-title="Hungary",HU: Disney Channel
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/50626
-#EXTINF:-1 group-title="Hungary",HU: Duck TV
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/50600
-#EXTINF:-1 tvg-id="DunaTV.hu" group-title="Hungary",HU: Duna TV
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/14997
-#EXTINF:-1 tvg-id="DunaWorld.hu" group-title="Hungary",HU: Duna World
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/50601
-#EXTINF:-1 group-title="Hungary",HU: Epic Drama
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/50611
-#EXTINF:-1 group-title="Hungary",HU: Eurosport 1
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/72610
-#EXTINF:-1 group-title="Hungary",HU: Eurosport 2
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/56762
-#EXTINF:-1 group-title="Hungary",HU: EWTN
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/57543
-#EXTINF:-1 tvg-id="FEM3.hu" group-title="Hungary",HU: Fem 3
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/23935
-#EXTINF:-1 tvg-id="Film4.hu" group-title="Hungary",HU: Film 4
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/77756
-#EXTINF:-1 group-title="Hungary",HU: Film Mania
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/50632
-#EXTINF:-1 group-title="Hungary",HU: Film Now
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/50623
-#EXTINF:-1 tvg-id="FilmPlus.hu@SD" group-title="Hungary",HU: Film+
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/14973
-#EXTINF:-1 group-title="Hungary",HU: Filmbox Arthouse
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/192764
-#EXTINF:-1 group-title="Hungary",HU: FilmboX Family
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/36693
-#EXTINF:-1 group-title="Hungary",HU: FilmBox Premium
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/23926
-#EXTINF:-1 group-title="Hungary",HU: FilmBox Stars
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/280266
-#EXTINF:-1 tvg-id="Galaxy4.hu" group-title="Hungary",HU: Galaxy 4
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/50620
-#EXTINF:-1 tvg-id="HalomTV.hu@SD" group-title="Hungary",HU: Halom TV
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/286659
-#EXTINF:-1 group-title="Hungary",HU: Hatoscsatorna
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/276049
-#EXTINF:-1 group-title="Hungary",HU: HBO
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/14978
-#EXTINF:-1 group-title="Hungary",HU: HBO 2
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/14979
-#EXTINF:-1 group-title="Hungary",HU: HBO 3
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/50615
-#EXTINF:-1 tvg-id="HegyvidekTV.hu@SD" group-title="Hungary",HU: Hegyvidek TV
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/286661
-#EXTINF:-1 group-title="Hungary",HU: Hir TV
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/72626
-#EXTINF:-1 tvg-id="HISTORY.hu" group-title="Hungary",HU: History
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/72611
-#EXTINF:-1 tvg-id="InvestigationDiscovery.hu" group-title="Hungary",HU: Investigation Discovery
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/77778
-#EXTINF:-1 tvg-id="IzauraTV.hu" group-title="Hungary",HU: Izaura TV
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/23934
-#EXTINF:-1 tvg-id="JimJam.hu" group-title="Hungary",HU: JimJam
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/77777
-#EXTINF:-1 tvg-id="JockyTV.hu" group-title="Hungary",HU: Jocky TV
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/77776
-#EXTINF:-1 tvg-id="KecskemetiTV.hu@SD" group-title="Hungary",HU: Kecskemeti TV
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/147234
-#EXTINF:-1 tvg-id="KomlosTV.hu" group-title="Hungary",HU: Komlos TV
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/286662
-#EXTINF:-1 tvg-id="LifeTv.hu" group-title="Hungary",HU: Life TV
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/14995
-#EXTINF:-1 group-title="Hungary",HU: Light Channel TV
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/145982
-#EXTINF:-1 tvg-id="m1.hu" group-title="Hungary",HU: M1
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/14980
-#EXTINF:-1 tvg-id="m2.HD.hu" group-title="Hungary",HU: M2
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/50627
-#EXTINF:-1 tvg-id="M4Sport.hu" group-title="Hungary",HU: M4 Sport
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/47708
-#EXTINF:-1 tvg-id="M5.hu" group-title="Hungary",HU: M5
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/14998
-#EXTINF:-1 group-title="Hungary",HU: Makói Városi TV
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/299416
-#EXTINF:-1 tvg-id="Minimax.hu" group-title="Hungary",HU: Minimax
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/77784
-#EXTINF:-1 tvg-id="MoziPlus.hu@SD" group-title="Hungary",HU: Mozi+
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/295175
-#EXTINF:-1 tvg-id="Moziverzum.hu" group-title="Hungary",HU: Moziverzum
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/14983
-#EXTINF:-1 group-title="Hungary",HU: MTV Hits
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/281646
-#EXTINF:-1 group-title="Hungary",HU: Music Channel
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/18820
-#EXTINF:-1 tvg-id="MuzsikaTV.hu" group-title="Hungary",HU: Muzsika TV
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/72613
-#EXTINF:-1 group-title="Hungary",HU: NAT GEO
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/47706
-#EXTINF:-1 group-title="Hungary",HU: NAT GEO Wild
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/72633
-#EXTINF:-1 group-title="Hungary",HU: Nick Junior
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/77781
-#EXTINF:-1 tvg-id="Nickelodeon.hu" group-title="Hungary",HU: nickelodeon
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/14986
-#EXTINF:-1 tvg-id="OzoneTv.hu" group-title="Hungary",HU: Ozone TV
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/77787
-#EXTINF:-1 group-title="Hungary",HU: Paramount Network
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/50636
-#EXTINF:-1 group-title="Hungary",HU: PAX TV
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/163990
-#EXTINF:-1 tvg-id="Prime.hu" group-title="Hungary",HU: Prime
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/50641
-#EXTINF:-1 tvg-id="RTLGold.hu" group-title="Hungary",HU: RTL Gold
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/50661
-#EXTINF:-1 group-title="Hungary",HU: RTL II
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/14999
-#EXTINF:-1 tvg-id="RTLKlub.hu" group-title="Hungary",HU: RTL Klub
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/23933
-#EXTINF:-1 tvg-id="RTL+.hu" group-title="Hungary",HU: RTL+
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/47737
-#EXTINF:-1 tvg-id="SlagerTV.hu" group-title="Hungary",HU: Slager TV
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/18418
-#EXTINF:-1 group-title="Hungary",HU: Sony Max
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/77763
-#EXTINF:-1 tvg-id="SorozatPlus.hu@SD" group-title="Hungary",HU: Sorozat+
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/72616
-#EXTINF:-1 tvg-id="Spektrum.hu" group-title="Hungary",HU: Spektrum
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/14992
-#EXTINF:-1 tvg-id="Spiler1.hu@SD" group-title="Hungary",HU: Spiler 1
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/56768
-#EXTINF:-1 tvg-id="Spiler2.hu@SD" group-title="Hungary",HU: Spiler 2
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/77769
-#EXTINF:-1 tvg-id="Sport1.hu" group-title="Hungary",HU: Sport 1
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/14987
-#EXTINF:-1 tvg-id="Sport2.hu" group-title="Hungary",HU: Sport 2
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/14988
-#EXTINF:-1 tvg-id="STORY4.hu" group-title="Hungary",HU: Story 4
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/47732
-#EXTINF:-1 tvg-id="SuperTV2.hu" group-title="Hungary",HU: Super TV 2
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/47719
-#EXTINF:-1 tvg-id="TheFishingHuntingChannel.hu@SD" group-title="Hungary",HU: The Fishing & Hunting Channel
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/23929
-#EXTINF:-1 tvg-id="TLC.hu" group-title="Hungary",HU: TLC
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/50655
-#EXTINF:-1 tvg-id="TravelChannel.hu" group-title="Hungary",HU: Travel Channel
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/14989
-#EXTINF:-1 tvg-id="TV2.hu" group-title="Hungary",HU: TV 2
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/14990
-#EXTINF:-1 tvg-id="TV2Comedy.hu" group-title="Hungary",HU: TV 2 Comedy
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/50622
-#EXTINF:-1 tvg-id="TV2Kids.hu" group-title="Hungary",HU: TV 2 Kids
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/47734
-#EXTINF:-1 tvg-id="TVPaprika.hu" group-title="Hungary",HU: TV Paprika
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/72133
-#EXTINF:-1 tvg-id="7TV.hu@SD" group-title="Hungary",HU: TV7 Bekescsaba
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/286668
-#EXTINF:-1 group-title="Hungary",HU: VH1 Europe
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/72634
-#EXTINF:-1 tvg-id="VIASAT3.hu" group-title="Hungary",HU: Viasat 3
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/14991
-#EXTINF:-1 tvg-id="VIASAT6.hu" group-title="Hungary",HU: Viasat 6
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/23938
-#EXTINF:-1 group-title="Hungary",HU: Viasat Explore
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/50669
-#EXTINF:-1 group-title="Hungary",HU: Viasat History
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/23402
-#EXTINF:-1 tvg-id="WilliamsTV.hu@SD" group-title="Hungary",HU: Williams TV
-http://aanax.com:8080/Miglior/f36FoHhJ0y7qYUQ2ZD/299417
 #EXTINF:-1 tvg-id="HeviziTV.hu@SD" group-title="Hungary",Hévízi TV (1080p)
 https://cloudfront44.lexanetwork.com:1344/relay03/livestream003.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="Hír FM" tvg-country="HU" group-title="Hungary",Hír FM
@@ -4378,8 +4092,6 @@ http://88.212.7.14/live/id_hun/index.m3u8
 #EXTINF:-1 tvg-id="IzauraTV.hu" group-title="Hungary",Izaura TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/izaura/index.m3u8
-#EXTINF:-1 tvg-id="IzauraTV.hu" tvg-name="Izaura TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Izaura_TV_logo.svg/250px-Izaura_TV_logo.svg.png" tvg-country="HU" group-title="Hungary",Izaura TV Ⓖ
-http://141.94.193.53:80/Izaura_TV_HD/index.m3u8
 #EXTINF:-1 tvg-id="JimJam.hu" group-title="Hungary",JimJam
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/jim_jam_hun/index.m3u8
@@ -4388,27 +4100,17 @@ http://88.212.7.14/live/jim_jam_hun/index.m3u8
 http://88.212.7.14/live/jocky/index.m3u8
 #EXTINF:-1 tvg-name="Juventus Rádió" tvg-country="HU" group-title="Hungary",Juventus Rádió
 https://budapest-cache-1.antik.sk/live/juventus/index.m3u8
-#EXTINF:-1 tvg-id="JaszsagiTersegiTV.hu@SD" group-title="Hungary",Jászsági Térségi TV (440p)
-https://cloudfront44.lexanetwork.com:1344/relay01/broadcast007.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="KanizsaTV.hu@SD" group-title="Hungary",Kanizsa TV (400p)
 https://cloudfront44.lexanetwork.com:1344/freerelay/kanizsavtv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="KaposTV.hu" tvg-name="Kapos TV" tvg-logo="https://kapos.hu/static/keptar/13/b/9490.jpg" tvg-country="HU" group-title="Hungary",Kapos TV
 https://cloudfront44.lexanetwork.com:1344/relay01/broadcast004.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="KaposTV.hu@SD" group-title="Hungary",Kapos TV (1080p)
-https://cloudfront63.lexanetwork.com:1344/relay01/livestream004.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="KarcagTV.hu@SD" group-title="Hungary",Karcag TV (720p)
 https://cloudfront41.lexanetwork.com:1344/relay03/livestream003.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="KecskemetiTV.hu@SD" group-title="Hungary",Kecskemeti TV (416p) [Not 24/7]
 http://rtmp1.40e.hu:8000/live/ktv.m3u8
-#EXTINF:-1 tvg-id="KecskemetiTV.hu@SD" group-title="Hungary",Kecskemeti TV (416p) [Not 24/7]
-https://eurobioinvest.hu:444/live/ktv.m3u8
-#EXTINF:-1 tvg-id="KiskorosTV.hu@SD" group-title="Hungary",Kiskőrös TV (720p)
-https://5cd03f21c7193.streamlock.net/kiskorostv/korostvlive/playlist.m3u8
 #EXTINF:-1 tvg-id="Kolyokklub.hu@SD" group-title="Hungary",Kolyokklub
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/kolyokklub_atk/index.m3u8
-#EXTINF:-1 tvg-id="KomlosTV.hu@SD" group-title="Hungary",Komlós TV (1080p) [Not 24/7]
-https://stream.streaming4u.hu/KomlosTV/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="KomaromiTelevizio.hu@SD" group-title="Hungary",Komáromi Televízió (400p)
 https://cloudfront44.lexanetwork.com:1344/relay01/HDE017.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="KossuthRadio.hu" tvg-name="Kossuth Rádió" tvg-country="HU" group-title="Hungary",Kossuth Rádió
@@ -4418,49 +4120,27 @@ http://193.225.32.62:8890/live.m3u8
 #EXTINF:-1 tvg-id="LifeTv.hu" group-title="Hungary",Life TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/lifetv/index.m3u8
-#EXTINF:-1 tvg-id="Loversenykozvetites.hu@SD" group-title="Hungary",Lóverseny közvetítés (420p)
-http://87.229.103.60:1935/liverelay/loverseny2.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="m1.hu" group-title="Hungary",M1 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_m_1_hungary_1200_atk/playlist.m3u8
 #EXTINF:-1 tvg-name="M1 Hiradó" tvg-logo="https://i.imgur.com/neddXUd.png" tvg-country="HU" group-title="Hungary",M1 Hiradó Ⓨ
 https://www.youtube.com/@M1-Hirado/live
-#EXTINF:-1 tvg-id="m1.hu" tvg-name="M1" tvg-logo="https://i.imgur.com/neddXUd.png" tvg-country="HU" group-title="Hungary",M1 Ⓖ
-http://141.94.193.53:80/M1_HD/index.m3u8
 #EXTINF:-1 tvg-id="m2.HD.hu" group-title="Hungary",M2 (1080p)
 http://88.212.7.14/live/m2_hun/index.m3u8
-#EXTINF:-1 tvg-id="m2PetofiTV.hu" tvg-name="M2 / Petőfi TV" tvg-logo="https://i.imgur.com/CzaDhmA.png" tvg-country="HU" group-title="Hungary",M2 / Petőfi TV Ⓖ
-http://141.94.193.53:80/M2_HD/index.m3u8
-#EXTINF:-1 tvg-id="M4Sport.hu" group-title="Hungary",M4 Sport
-http://88.212.7.14/live/m4_hun/index.m3u8
 #EXTINF:-1 tvg-id="M4Sport.hu" group-title="Hungary",M4 Sport (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/uatlmvixrr/index.m3u8
-#EXTINF:-1 tvg-id="M4Sport.hu" tvg-name="M4 Sport" tvg-logo="https://nb1.hu/uploads/news/3/31023.jpg" tvg-country="HU" group-title="Hungary",M4 Sport Ⓖ
-http://141.94.193.53:80/M4_Sport_HD/index.m3u8
 #EXTINF:-1 tvg-id="M5.hu" group-title="Hungary",M5 (1080p)
 http://88.212.7.14/live/test_m_5_hun_atk_1200/playlist.m3u8
-#EXTINF:-1 tvg-id="M5.hu" tvg-name="M5 Hungary" tvg-logo="https://i.imgur.com/qLQz2V6.png" tvg-country="HU" group-title="Hungary",M5 Hungary Ⓖ
-http://141.94.193.53:80/M5_HD/index.m3u8
 #EXTINF:-1 tvg-id="Magyar.Mozi.TV.hu" group-title="Hungary",Magyar Mozi TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/mozi/index.m3u8
-#EXTINF:-1 tvg-id="MakoiVarosiTelevizio.hu@SD" group-title="Hungary",Makói Városi (576p)
-http://makomedia.mikrohalo.hu/hls/makotv.m3u8
-#EXTINF:-1 tvg-id="Match.4.hu" group-title="Hungary",Match4 (1080p)
-http://141.94.193.53:80/Match4_HD/index.m3u8
-#EXTINF:-1 tvg-id="Max4.hu" group-title="Hungary",MAX4 (1080p)
-http://141.94.193.53:80/MAX4_HD/index.m3u8
-#EXTINF:-1 tvg-id="MezokovesdiTelevizio.hu@SD" group-title="Hungary",Mezőkövesdi Televízió (360p)
-https://cloudfront44.lexanetwork.com:1344/freerelay/mezokovesdvtv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Minimax.hu" group-title="Hungary",Minimax
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/minimax_hun/index.m3u8
 #EXTINF:-1 tvg-id="Mozi+.hu" group-title="Hungary",Mozi+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/mozi_plusz/index.m3u8
-#EXTINF:-1 tvg-id="Mozi+.hu" tvg-name="Mozi+" tvg-country="HU" group-title="Hungary",Mozi+ Ⓖ
-http://141.94.193.53:80/Mozi+_HD/index.m3u8
 #EXTINF:-1 tvg-id="Moziklub.hu" group-title="Hungary",Moziklub
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/moziklub_atk/index.m3u8
@@ -4489,14 +4169,6 @@ http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8
 http://88.212.7.14/live/nicktoons_hungary/index.m3u8
 #EXTINF:-1 tvg-id="OroszlanyiVarosiTelevizio.hu@SD" group-title="Hungary",Oroszlányi Városi Televízió (720p)
 https://cloudfront44.lexanetwork.com:1344/relay01/broadcast002.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="OrszaggyulesOGYplenaris.hu@SD" group-title="Hungary",Országgyűlés (Plenáris) (720p) [Not 24/7]
-http://plenaris.parlament.hu:1935/edgelive/smil:mkogyplen.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="OrszaggyulesOGYplenaris.hu@SD" group-title="Hungary",Országgyűlés (Plenáris) (720p) [Not 24/7]
-https://plenaris.parlament.hu:446/edgelive/smil:mkogyplen.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="OrszaggyulesOGYTAB.hu@SD" group-title="Hungary",Országgyűlés (Törvényalkotási bizottság) (720p) [Not 24/7]
-http://tab.parlament.hu:1935/edgelive/smil:mkogytab.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="OrszaggyulesOGYTAB.hu@SD" group-title="Hungary",Országgyűlés (Törvényalkotási bizottság) (720p) [Not 24/7]
-https://tab.parlament.hu:446/edgelive/smil:mkogytab.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="OxygenMusic.hu@HD" group-title="Hungary",Oxygen Music (1080p)
 https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
 #EXTINF:-1 tvg-id="OzoneTv.hu" group-title="Hungary",Ozone TV
@@ -4504,17 +4176,9 @@ https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
 http://88.212.7.14/live/ozone/index.m3u8
 #EXTINF:-1 tvg-id="Pannon.RTV.rs" group-title="Hungary",Pannon RTV (648p)
 https://stream.nmih.hu:4102/live.m3u8
-#EXTINF:-1 tvg-id="PetofiRadio.hu" tvg-name="Petőfi Rádió" tvg-country="HU" group-title="Hungary",Petőfi Rádió
-https://budapest-cache-1.antik.sk/live/petofi_radio/index.m3u8
-#EXTINF:-1 tvg-id="PilisTV.hu@SD" group-title="Hungary",PilisTV (1080p) [Geo-blocked]
-https://stream.streaming4u.hu/PilisTV/index.m3u8
 #EXTINF:-1 tvg-id="Prime.hu" group-title="Hungary",Prime
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/prime/index.m3u8
-#EXTINF:-1 tvg-id="PVTV.hu" tvg-name="Putnok Városi TV" tvg-logo="https://i.imgur.com/eKXPBFb.png" tvg-country="HU" group-title="Hungary",Putnok Városi TV
-http://91.147.248.75:5080/LiveApp/streams/nvUds5LHykQyOVXZ1706907141950.m3u8
-#EXTINF:-1 tvg-id="PVTV.hu@SD" group-title="Hungary",Putnok Városi TV (720p)
-http://78.47.126.198:5080/LiveApp/streams/902003217052313577741820.m3u8?token=null
 #EXTINF:-1 tvg-name="Retró Rádió" tvg-country="HU" group-title="Hungary",Retró Rádió
 https://budapest-cache-1.antik.sk/live/retro/index.m3u8
 #EXTINF:-1 tvg-id="RTL+.hu" group-title="Hungary",RTL
@@ -4528,17 +4192,11 @@ http://88.212.7.14/live/test_rtl_plus_hungary_1200_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="RTLKetto.hu@SD" group-title="Hungary",RTL Ketto
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_rtl2_hungary_1200_atk/playlist.m3u8
-#EXTINF:-1 tvg-id="RTLKlub.hu" tvg-name="RTL Klub" tvg-logo="https://i.imgur.com/ruRshE1.png" tvg-country="HU" group-title="Hungary",RTL Klub
-http://141.94.193.53:80/RTL_HD/index.m3u8
 #EXTINF:-1 tvg-id="RTL.OTTHON.hu" group-title="Hungary",RTL Otthon
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/rtl_otthon_atk/index.m3u8
 #EXTINF:-1 tvg-name="Rádió1" tvg-country="HU" group-title="Hungary",Rádió1
 https://budapest-cache-1.antik.sk/live/radio_1/index.m3u8
-#EXTINF:-1 tvg-id="RakosmenteTV.hu@SD" group-title="Hungary",Rákosmente TV (720p)
-http://rakosmentetv.hu:8080/hls/rmtv.m3u8
-#EXTINF:-1 tvg-id="RegioPluszTV.hu@SD" group-title="Hungary",RégióPlusz TV (1080p) [Geo-blocked]
-https://stream.streaming4u.hu/RegioPluszTV/index.m3u8
 #EXTINF:-1 tvg-id="SIXOTV.hu@SD" group-title="Hungary",SIXO TV (360p)
 https://cloudfront44.lexanetwork.com:1344/relay01/HDE038.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="SlagerTV.hu" group-title="Hungary",Slager TV
@@ -4546,8 +4204,6 @@ https://cloudfront44.lexanetwork.com:1344/relay01/HDE038.sdp/playlist.m3u8
 http://88.212.7.14/live/test_slager_tv_hungary_1200_atk/playlist.m3u8
 #EXTINF:-1 tvg-name="Sláger FM" tvg-country="HU" group-title="Hungary",Sláger FM
 https://budapest-cache-1.antik.sk/live/slager/index.m3u8
-#EXTINF:-1 tvg-id="SoltvadkertiTelevizio.hu@SD" group-title="Hungary",Soltvadkerti Televízió (720p)
-http://79.120.178.90:1935/soltvadkerttv/soltvlive/playlist.m3u8
 #EXTINF:-1 tvg-id="Sorozat+.hu" group-title="Hungary",Sorozat+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_sorozat_hungary_1200_atk/playlist.m3u8
@@ -4560,10 +4216,6 @@ http://88.212.7.14/live/spektrum_hun/index.m3u8
 #EXTINF:-1 tvg-id="SpektrumHome.hu" group-title="Hungary",Spektrum Home
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/spektrum_home_hun/index.m3u8
-#EXTINF:-1 tvg-id="SpektrumHome.hu" tvg-name="Spektrum Home" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2d/Spektrum-home.png" tvg-country="HU" group-title="Hungary",Spektrum Home Ⓖ
-http://141.94.193.53:80/Spektrum_Home_HD/index.m3u8
-#EXTINF:-1 tvg-id="Spektrum.hu" tvg-name="Spektrum" tvg-country="HU" group-title="Hungary",Spektrum Ⓖ
-http://141.94.193.53:80/Spektrum_HD/index.m3u8
 #EXTINF:-1 tvg-id="Spiler1.hu@SD" group-title="Hungary",Spiler 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/spiler1/index.m3u8
@@ -4578,10 +4230,6 @@ http://88.212.7.14/live/sport1_hun/index.m3u8
 #EXTINF:-1 tvg-id="Sport2.hu" group-title="Hungary",Sport 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/sport2_hun/index.m3u8
-#EXTINF:-1 tvg-id="Sport1.hu" tvg-name="Sport1" tvg-country="HU" group-title="Hungary",Sport1 Ⓖ
-http://141.94.193.53:80/Sport_1_HD/index.m3u8
-#EXTINF:-1 tvg-id="Sport2.hu" tvg-name="Sport2" tvg-country="HU" group-title="Hungary",Sport2 Ⓖ
-http://141.94.193.53:80/Sport_2_HD/index.m3u8
 #EXTINF:-1 tvg-id="STORY4.hu" group-title="Hungary",Story4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_story_4_atk_1200/playlist.m3u8
@@ -4593,8 +4241,6 @@ http://88.212.7.14/live/story_4_cze_atk/index.m3u8
 http://88.212.7.14/live/test_super_tv2_hungary_1200_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="SzolnokTV.hu@SD" group-title="Hungary",Szolnok TV (1080p)
 https://cloudfront44.lexanetwork.com:1344/relay01/livestream004.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="SzecsenyTV.hu@SD" group-title="Hungary",Szécsény TV (720p)
-http://iptv.eurocable.co.hu/EC-SZECSENYTVHD/index.m3u8
 #EXTINF:-1 tvg-id="TataiTV.hu@SD" group-title="Hungary",Tatai TV (1080p)
 https://cloudfront44.lexanetwork.com:1344/relay01/broadcast006.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Telepaks.hu" group-title="Hungary",TelePaks (396p)
@@ -4604,16 +4250,10 @@ http://88.212.7.14/live/test_fishing_hunting/playlist.m3u8
 #EXTINF:-1 tvg-id="TheFishingHuntingChannel.hu@HD" group-title="Hungary",The Fishing & Hunting Channel HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/fishing_hun/index.m3u8
-#EXTINF:-1 tvg-id="TiszaTV.hu@SD" group-title="Hungary",Tisza TV (576p) [Not 24/7]
-https://www.tiszatv.hu/onlinetv/tiszatv_1.m3u8
 #EXTINF:-1 tvg-id="TLC.hu" group-title="Hungary",TLC
 http://88.212.7.14/live/tlc_hungary/index.m3u8
 #EXTINF:-1 tvg-id="TravelChannel.hu" group-title="Hungary",Travel Channel
 http://88.212.7.14/live/travel_hun/index.m3u8
-#EXTINF:-1 tvg-id="TrimedioTV.hu@SD" group-title="Hungary",Trimedio TV (1080p) [Geo-blocked]
-https://stream.streaming4u.hu/TriMedioTV/index.m3u8
-#EXTINF:-1 tvg-id="TVBudakalasz.hu@SD" group-title="Hungary",TV Budakalasz (1080p) [Not 24/7]
-https://stream.streaming4u.hu/TVBudakalasz/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TVEger.hu@SD" group-title="Hungary",TV Eger (1080p)
 http://stream.tveger.hu:8010/live.m3u8
 #EXTINF:-1 tvg-id="TVKeszthely.hu@SD" group-title="Hungary",TV Keszthely (360p)
@@ -4621,15 +4261,9 @@ https://cloudfront44.lexanetwork.com:1344/freerelay/keszthelyivtv.sdp/playlist.m
 #EXTINF:-1 tvg-id="TVPaprika.hu" group-title="Hungary",TV Paprika
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/parpika_hun/index.m3u8
-#EXTINF:-1 tvg-id="TVPaprika.hu" tvg-name="TV Paprika" tvg-country="HU" group-title="Hungary",TV Paprika Ⓖ
-http://141.94.193.53:80/TV_Paprika_HD/index.m3u8
-#EXTINF:-1 tvg-id="TVSzentendre.hu@SD" group-title="Hungary",TV Szentendre (1080p) [Geo-blocked]
-https://stream.streaming4u.hu/TVSzentendre/index.m3u8
 #EXTINF:-1 tvg-id="TV2.hu" group-title="Hungary",TV2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_tv_2_hungary_1200_atk/playlist.m3u8
-#EXTINF:-1 tvg-id="TV2.hu" tvg-name="TV2" tvg-logo="https://nlc.p3k.hu/uploads/2021/09/tv2-logo.jpg" tvg-country="HU" group-title="Hungary",TV2
-http://141.94.193.53:80/TV2_HD/index.m3u8
 #EXTINF:-1 tvg-id="TV2Comedy.hu" group-title="Hungary",TV2 Comedy
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/tv2_comedy/index.m3u8
@@ -4642,8 +4276,6 @@ http://88.212.7.14/live/test_lichi_tv_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TV4.hu" group-title="Hungary",TV4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_tv_4_hun_atk_1200/playlist.m3u8
-#EXTINF:-1 tvg-id="TV4.hu" tvg-name="TV4" tvg-country="HU" group-title="Hungary",TV4
-http://141.94.193.53:80/TV4_HD/index.m3u8
 #EXTINF:-1 tvg-id="7TV.hu@SD" group-title="Hungary",TV7 Bekescsaba (360p)
 https://stream.y5.hu/stream/stream_bekescsaba/stream.m3u8
 #EXTINF:-1 tvg-id="VIASAT3.hu" group-title="Hungary",Viasat 3
@@ -4652,21 +4284,9 @@ http://88.212.7.14/live/viasat3/index.m3u8
 #EXTINF:-1 tvg-id="VIASAT6.hu" group-title="Hungary",Viasat 6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/viasat6/index.m3u8
-#EXTINF:-1 tvg-id="VIASAT6.hu" tvg-name="Viasat 6" tvg-logo="https://i.imgur.com/kypSbFX.png" tvg-country="HU" group-title="Hungary",Viasat 6
-http://88.212.15.17/live/viasat6/index.m3u8
 #EXTINF:-1 tvg-id="VIASAT2.hu" group-title="Hungary",Viasat2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/viasat2/index.m3u8
-#EXTINF:-1 tvg-id="VTVFuzesabony.hu@SD" group-title="Hungary",VTV Füzesabony (720p) [Not 24/7]
-https://stream.nmih.hu:7962/live.m3u8
-#EXTINF:-1 tvg-id="VTVMor.hu@SD" group-title="Hungary",VTV Mór (360p)
-https://cloudfront44.lexanetwork.com:1344/freerelay/morvtv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="VasarhelyiTelevizio.hu@SD" group-title="Hungary",Vásárhelyi Televízió (576p)
-https://stream.vasarhelyitelevizio.hu/stream/stream.m3u8
-#EXTINF:-1 tvg-id="VolgyhidTV.hu@SD" group-title="Hungary",Völgyhíd TV (540p)
-https://5cd03f21c7193.streamlock.net/volgyhidtv/mediakft/playlist.m3u8
-#EXTINF:-1 tvg-id="WilliamsTV.hu@SD" group-title="Hungary",Williams TV (480p)
-http://79.120.178.90:1935/williams/williamstv/playlist.m3u8
 #EXTINF:-1 tvg-id="XVTV.hu@SD" group-title="Hungary",XV TV (480p)
 https://cloudfront44.lexanetwork.com:1344/relay01/HDE051.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="ZalaegerszegiTV.hu@SD" group-title="Hungary",Zalaegerszegi TV (360p)
@@ -4674,8 +4294,6 @@ https://cloudfront44.lexanetwork.com:1344/freerelay/zegtv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Zenebutik.hu" group-title="Hungary",Zenebutik
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/zenebutik/index.m3u8
-#EXTINF:-1 tvg-id="ZugloTV.hu@SD" group-title="Hungary",Zuglo TV (360p)
-https://cloudfront44.lexanetwork.com:1344/freerelay/zuglotv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="OzdiVarosiTV.hu@SD" group-title="Hungary",Ózdi Városi TV (720p) [Not 24/7]
 http://stream.nmih.hu:7980/live.m3u8
 #EXTINF:-1 tvg-id="Althingi.is@SD" group-title="Iceland",Althingi (1080p) [Not 24/7]
