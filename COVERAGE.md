@@ -1,55 +1,53 @@
 # EPG coverage
 
-Built 2026-12-20 10:52 UTC. **2460 of 7739 playlist entries (31.8%)** have guide data; 1396 guide channels, 200288 programmes, 7 days ahead.
+Built 2026-12-21 12:34 UTC. **1376 of 4873 playlist entries (28.2%)** have guide data; 1041 guide channels, 155498 programmes, 7 days ahead.
 
 | Country | Entries | With guide | % |
 |---|---:|---:|---:|
-| Albania | 33 | 10 | 30% |
+| Albania | 23 | 7 | 30% |
 | Andorra | 1 | 0 | 0% |
-| Austria | 54 | 20 | 37% |
-| Belarus | 46 | 8 | 17% |
-| Belgium | 70 | 34 | 49% |
-| Bosnia and Herzegovina | 27 | 7 | 26% |
-| Bulgaria | 75 | 38 | 51% |
-| Croatia | 38 | 32 | 84% |
-| Cyprus | 22 | 9 | 41% |
-| Czech Republic | 109 | 85 | 78% |
-| Denmark | 265 | 14 | 5% |
-| Estonia | 31 | 0 | 0% |
+| Austria | 36 | 16 | 44% |
+| Belarus | 18 | 1 | 6% |
+| Belgium | 42 | 16 | 38% |
+| Bosnia and Herzegovina | 12 | 3 | 25% |
+| Bulgaria | 70 | 36 | 51% |
+| Croatia | 22 | 17 | 77% |
+| Cyprus | 13 | 3 | 23% |
+| Czech Republic | 103 | 82 | 80% |
+| Denmark | 245 | 6 | 2% |
+| Estonia | 24 | 0 | 0% |
 | Faroe Islands | 2 | 0 | 0% |
-| Finland | 81 | 38 | 47% |
-| France | 485 | 151 | 31% |
-| Germany | 486 | 135 | 28% |
-| Greece | 114 | 57 | 50% |
-| Holy See (Vatican City State) | 3 | 3 | 100% |
-| Hungary | 307 | 147 | 48% |
-| Iceland | 8 | 4 | 50% |
-| Ireland | 28 | 10 | 36% |
-| Italy | 784 | 132 | 17% |
-| Kosovo | 11 | 0 | 0% |
-| Latvia | 21 | 12 | 57% |
-| Lithuania | 21 | 15 | 71% |
-| Luxembourg | 15 | 6 | 40% |
-| Malta | 28 | 11 | 39% |
-| Moldova | 25 | 0 | 0% |
+| Finland | 62 | 32 | 52% |
+| France | 433 | 154 | 36% |
+| Germany | 385 | 103 | 27% |
+| Greece | 97 | 45 | 46% |
+| Hungary | 121 | 71 | 59% |
+| Iceland | 6 | 4 | 67% |
+| Ireland | 22 | 13 | 59% |
+| Italy | 561 | 121 | 22% |
+| Kosovo | 8 | 0 | 0% |
+| Latvia | 6 | 5 | 83% |
+| Lithuania | 8 | 7 | 88% |
+| Luxembourg | 12 | 3 | 25% |
+| Malta | 4 | 3 | 75% |
+| Moldova | 18 | 0 | 0% |
 | Monaco | 3 | 0 | 0% |
-| Montenegro | 7 | 1 | 14% |
-| Netherlands | 247 | 44 | 18% |
-| North Macedonia | 49 | 17 | 35% |
-| Norway | 212 | 14 | 7% |
-| Poland | 226 | 123 | 54% |
-| Portugal | 68 | 42 | 62% |
-| Romania | 175 | 94 | 54% |
-| Russia | 1249 | 391 | 31% |
-| San Marino | 2 | 0 | 0% |
-| Serbia | 59 | 51 | 86% |
-| Slovakia | 117 | 35 | 30% |
-| Slovenia | 24 | 22 | 92% |
-| Spain | 495 | 97 | 20% |
-| Sweden | 247 | 15 | 6% |
-| Switzerland | 38 | 22 | 58% |
-| Turkey | 242 | 89 | 37% |
-| Ukraine | 239 | 156 | 65% |
-| United Kingdom | 850 | 269 | 32% |
+| Montenegro | 3 | 1 | 33% |
+| Netherlands | 165 | 23 | 14% |
+| North Macedonia | 14 | 4 | 29% |
+| Norway | 195 | 7 | 4% |
+| Poland | 123 | 53 | 43% |
+| Portugal | 38 | 17 | 45% |
+| Romania | 250 | 126 | 50% |
+| Russia | 253 | 30 | 12% |
+| Serbia | 32 | 26 | 81% |
+| Slovakia | 92 | 32 | 35% |
+| Slovenia | 1 | 1 | 100% |
+| Spain | 355 | 53 | 15% |
+| Sweden | 250 | 34 | 14% |
+| Switzerland | 26 | 15 | 58% |
+| Turkey | 136 | 51 | 38% |
+| Ukraine | 100 | 57 | 57% |
+| United Kingdom | 483 | 98 | 20% |
 
 Sources that failed to download this run: cy, ee, ie, mc, md, sk
