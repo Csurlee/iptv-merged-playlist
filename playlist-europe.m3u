@@ -174,7 +174,7 @@ https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8
 https://funradiovisionhd.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8
 #EXTINF:-1 tvg-id="JapanimTV.be@SD" group-title="Belgium",Japanim TV (1080p)
 https://foxkidstv.be:3369/stream/play.m3u8
-#EXTINF:-1 tvg-id="JustforLaughsGags.us@SD" group-title="Belgium",Just For Laughs Gags (720p)
+#EXTINF:-1 tvg-id="Just.For.Laughs.Gags.us" group-title="Belgium",Just For Laughs Gags (720p)
 https://distributionsjustepourrire-justforlaughsgags-1-be.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Klara.be" group-title="Belgium",Klara (720p)
 https://live.vrtcdn.be/groupb/live/9c429b62-e160-417a-b438-cdf985bcd352/live.isml/.m3u8
@@ -192,7 +192,7 @@ https://live.vrtcdn.be/groupa/live/1718328a-5c53-410d-87ec-d8db68124cfc/live.ism
 https://odmedia-mojitv-1-be.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Notele.be@SD" group-title="Belgium",Notele (576p) [Not 24/7]
 https://streaming01.divercom.be/notele_live/direct.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="QU4TRELiegeMedia.be@SD" group-title="Belgium",Qu4tre (1080p)
+#EXTINF:-1 tvg-id="Qu4treLiegeMedia.be" group-title="Belgium",Qu4tre (1080p)
 https://tvlocales-live.freecaster.com/rtc/95d2f6ec-22f7-4027-b23d-d5372116b2ad/95d2f6ec-22f7-4027-b23d-d5372116b2ad.isml/master.m3u8
 #EXTINF:-1 tvg-id="Radio1.be@SD" group-title="Belgium",Radio 1 (720p)
 https://live.vrtcdn.be/groupa/live/3c3a12b5-093d-4a19-ae1f-3e775433286e/live.isml/.m3u8
@@ -331,10 +331,10 @@ http://213.91.179.28:8000/play/a045
 http://213.91.179.28:8000/play/a047
 #EXTINF:-1 tvg-id="DiscoveryChannel.bg" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Bulgaria",Discovery Channel (Bulgaria)
 http://213.91.179.28:8000/play/a044
-#EXTINF:-1 tvg-id="DisneyChannel.bg" group-title="Bulgaria",Disney Channel
+#EXTINF:-1 tvg-id="Disney.Channel.bg" group-title="Bulgaria",Disney Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a059
-#EXTINF:-1 tvg-id="DisneyChannel.bg" group-title="Bulgaria",Disney Channel (576i)
+#EXTINF:-1 tvg-id="Disney.Channel.bg" group-title="Bulgaria",Disney Channel (576i)
 http://87.120.179.187:8000/play/a010
 #EXTINF:-1 tvg-id="DSTV.bg@SD" group-title="Bulgaria",DSTV (614p) [Not 24/7]
 http://46.249.95.140:8081/hls/data.m3u8
@@ -437,7 +437,7 @@ https://tv.tvsb.bg/112.m3u8
 http://zagoratv.ddns.net:8080/tvzagora.m3u8
 #EXTINF:-1 tvg-id="TV1.bg" tvg-name="TV1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/64/Tv1-new.png" tvg-country="BG" group-title="Bulgaria",TV1
 https://tv1.cloudcdn.bg/temp/livestream.m3u8
-#EXTINF:-1 tvg-id="VivacomArena.bg" group-title="Bulgaria",Vivacom Arena
+#EXTINF:-1 tvg-id="Vivacom.Arena.bg" group-title="Bulgaria",Vivacom Arena
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a053
 #EXTINF:-1 tvg-id="bravo!.KIDS.hr" group-title="Croatia",Bravo! Kids TV
@@ -512,7 +512,7 @@ https://www.youtube.com/@TV2020KIBRIS/live
 http://l3.cloudskep.com/cybcsat/abr/playlist.m3u8
 #EXTINF:-1 tvg-id="ANIMALPLANET.cz" group-title="Czech Republic",Animal Planet
 http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8
-#EXTINF:-1 tvg-id="Ballcasterz.cz" group-title="Czech Republic",Ballcasterz
+#EXTINF:-1 tvg-id="Ballcasterz.cz@SD" group-title="Czech Republic",Ballcasterz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://antik.streaming.tivio.studio/channels/yXDwkH0CbFfkhU7ZnHlT/index.m3u8
 #EXTINF:-1 tvg-id="BARRANDOVKRIMI.cz" group-title="Czech Republic",Barrandov Krimi (1080p)
@@ -594,10 +594,10 @@ https://5ca49f2417d90.streamlock.net/mnau/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="NATIONALGEOGRAPHIC.cz" group-title="Czech Republic",National Geographic
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.15.50/live/test_ngc/playlist.m3u8
-#EXTINF:-1 tvg-id="National.Geographic.Wild.(pl).cz" group-title="Czech Republic",National Geographic Wild
+#EXTINF:-1 tvg-id="National.Geographic.Wild.(hr).cz" group-title="Czech Republic",National Geographic Wild
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.15.50/live/test_ngw/playlist.m3u8
-#EXTINF:-1 tvg-id="Nick.Jr..(pl).cz" group-title="Czech Republic",Nick Jr.
+#EXTINF:-1 tvg-id="Nick.Jr..cz" group-title="Czech Republic",Nick Jr.
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.15.50/live/test_nick_jr/playlist.m3u8
 #EXTINF:-1 tvg-id="NICKELODEON.cz" group-title="Czech Republic",Nickelodeon
@@ -865,9 +865,9 @@ https://jmp2.uk/plu-61de96114757070008d33cae.m3u8
 https://jmp2.uk/plu-63a1cab19ab2df0007bf1c8b.m3u8
 #EXTINF:-1 tvg-id="MTVExOnTheBeach.se@DK" group-title="Denmark",Ex On The Beach
 https://jmp2.uk/plu-61c0909b872c650008ed42e4.m3u8
-#EXTINF:-1 tvg-id="FailArmy.us@US" group-title="Denmark",FailArmy (720p)
+#EXTINF:-1 tvg-id="FailArmy.us" group-title="Denmark",FailArmy (720p)
 https://jmp2.uk/plu-6177f6bf7693550007531275.m3u8
-#EXTINF:-1 tvg-id="FailArmy.us@US" group-title="Denmark",Failarmy International (720p)
+#EXTINF:-1 tvg-id="FailArmy.us" group-title="Denmark",Failarmy International (720p)
 https://failarmy-international-dk.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="FamilienfraBryggen.se@DK" group-title="Denmark",Familien fra Bryggen
 https://jmp2.uk/plu-61c19c8c9863900007acaa57.m3u8
@@ -945,9 +945,9 @@ https://jmp2.uk/plu-6442508e5a0cd500083edd3c.m3u8
 https://jmp2.uk/plu-6728c831c7626f0008b28127.m3u8
 #EXTINF:-1 tvg-id="JudgeJudy.se@DK" group-title="Denmark",Judge Judy
 https://jmp2.uk/plu-6380c36389eccc000858c50f.m3u8
-#EXTINF:-1 tvg-id="JustforLaughsGags.us@SD" group-title="Denmark",Just for Laughs GAGS
+#EXTINF:-1 tvg-id="Just.For.Laughs.Gags.us" group-title="Denmark",Just for Laughs GAGS
 https://jmp2.uk/plu-6177fd9812fe0c000726f9eb.m3u8
-#EXTINF:-1 tvg-id="JustforLaughsGags.us@SD" group-title="Denmark",Just For Laughs Gags (720p)
+#EXTINF:-1 tvg-id="Just.For.Laughs.Gags.us" group-title="Denmark",Just For Laughs Gags (720p)
 https://distributionsjustepourrire-justforlaughsgags-1-dk.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="KanalHovedstaden.dk@SD" group-title="Denmark",Kanal Hovedstaden (720p) [Not 24/7]
 http://khkbh.dk:8080/hls/livestream/index.m3u8
@@ -1021,7 +1021,7 @@ https://jmp2.uk/plu-68921b2f4fa995eff24df6c8.m3u8
 https://jmp2.uk/plu-66fbf4d3d7de140008d41f5b.m3u8
 #EXTINF:-1 tvg-id="NonStopKungFu.se@DK" group-title="Denmark",NonStop Kung Fu
 https://jmp2.uk/plu-6728d2be529ac9000830dc15.m3u8
-#EXTINF:-1 tvg-id="Nosey.us@US" group-title="Denmark",Nosey
+#EXTINF:-1 tvg-id="Nosey.us" group-title="Denmark",Nosey
 https://jmp2.uk/plu-619e1ef4f42ad90007e00a21.m3u8
 #EXTINF:-1 tvg-id="Numbers.se@DK" group-title="Denmark",Numbers
 https://jmp2.uk/plu-62bebb3a67307900077a7f9d.m3u8
@@ -1033,7 +1033,7 @@ https://jmp2.uk/plu-629e095e511d4b00070c9f44.m3u8
 https://jmp2.uk/plu-61c19af83fae0a00078c8918.m3u8
 #EXTINF:-1 tvg-id="ParadiseHotelUnderlagnerne.se@DK" group-title="Denmark",Paradise Hotel: Under lagnerne
 https://jmp2.uk/plu-662b71658dd8160008fc3abf.m3u8
-#EXTINF:-1 tvg-id="PeopleAreAwesome.us@SD" group-title="Denmark",People are Awesome (720p)
+#EXTINF:-1 tvg-id="People.are.Awesome.us" group-title="Denmark",People are Awesome (720p)
 https://jukin-peopleareawesome-2-dk.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PGATour.us@SD" group-title="Denmark",PGA TOUR (720p)
 https://jmp2.uk/plu-66c870112630fc0008137ae2.m3u8
@@ -1229,7 +1229,7 @@ https://jmp2.uk/plu-62b9b63d3bbe9000073c0a2d.m3u8
 https://jmp2.uk/plu-6909e5c3a3a4b49706b8373b.m3u8
 #EXTINF:-1 group-title="Denmark",World of Love Island (720p)
 https://jmp2.uk/plu-6440f8ba939a5900082bddc8.m3u8
-#EXTINF:-1 tvg-id="WorldPokerTour.us@US" group-title="Denmark",World Poker Tour
+#EXTINF:-1 tvg-id="World.Poker.Tour.us" group-title="Denmark",World Poker Tour
 https://jmp2.uk/plu-6177f8fdef21ab0007332b53.m3u8
 #EXTINF:-1 tvg-id="BestofDanceTV.ee@SD" group-title="Estonia",Best of Dance TV (1080p)
 https://m1b2.worldcast.tv/dancetelevisionone/dancetelevisionone.m3u8
@@ -1241,13 +1241,13 @@ https://m1b2.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8
 https://m2b2.worldcast.tv:7443/dancetelevisionfive/dancetelevisionfive.m3u8
 #EXTINF:-1 tvg-id="DanceTVTechnoWarehouse.ee@SD" group-title="Estonia",DanceTV Techno Warehouse (1080p)
 https://m2b2.worldcast.tv:7443/dancetelevisionthree/dancetelevisionthree.m3u8
-#EXTINF:-1 tvg-id="ETVPlus.ee@SD" group-title="Estonia",ETV (720p)
+#EXTINF:-1 tvg-id="ETV.ee@SD" group-title="Estonia",ETV (720p)
 https://sb.err.ee/live/etv.m3u8
-#EXTINF:-1 tvg-id="ETVPlus.ee@SD" tvg-name="ETV" tvg-logo="https://i.imgur.com/5URjPgG.png" tvg-country="EE" group-title="Estonia",ETV Ⓖ
+#EXTINF:-1 tvg-id="ETV.ee@SD" tvg-name="ETV" tvg-logo="https://i.imgur.com/5URjPgG.png" tvg-country="EE" group-title="Estonia",ETV Ⓖ
 http://sb.err.ee/live/etv.m3u8
-#EXTINF:-1 tvg-id="ETVPlus.ee@SD" group-title="Estonia",ETV+ (720p)
+#EXTINF:-1 tvg-id="ETV.ee@SD" group-title="Estonia",ETV+ (720p)
 https://sb.err.ee/live/etvpluss.m3u8
-#EXTINF:-1 tvg-id="ETVPlus.ee@SD" tvg-name="ETV+" tvg-logo="https://i.imgur.com/YAubPlU.png" tvg-country="EE" group-title="Estonia",ETV+ Ⓖ
+#EXTINF:-1 tvg-id="ETV.ee@SD" tvg-name="ETV+" tvg-logo="https://i.imgur.com/YAubPlU.png" tvg-country="EE" group-title="Estonia",ETV+ Ⓖ
 http://sb.err.ee/live/etvpluss.m3u8
 #EXTINF:-1 tvg-id="ETV2.ee@SD" group-title="Estonia",ETV2 (720p)
 https://sb.err.ee/live/etv2.m3u8
@@ -1300,7 +1300,7 @@ https://94a3e237.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 https://lds-donttellbride-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Eveo.fi" group-title="Finland",Eveo (720p) [Not 24/7]
 https://live-fi.tvkaista.net/eveo/live.m3u8?hd=true
-#EXTINF:-1 tvg-id="FailArmy.us@US" group-title="Finland",Failarmy International (720p)
+#EXTINF:-1 tvg-id="FailArmy.us" group-title="Finland",Failarmy International (720p)
 https://failarmy-international-fi.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Finland",Ghost (720p)
 https://9485e5d3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dob3N0SU5UTF9ITFM/playlist.m3u8
@@ -1322,7 +1322,7 @@ https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8
 https://live-fi.tvkaista.net/jim/live.m3u8?src=freetv
 #EXTINF:-1 tvg-id="Jim.fi" group-title="Finland",Jim (720p)
 https://live-fi.tvkaista.net/jim/live.m3u8?hd=true
-#EXTINF:-1 tvg-id="JustforLaughsGags.us@SD" group-title="Finland",Just For Laughs Gags (720p)
+#EXTINF:-1 tvg-id="Just.For.Laughs.Gags.us" group-title="Finland",Just For Laughs Gags (720p)
 https://distributionsjustepourrire-justforlaughsgags-1-fi.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Kutonen.fi" tvg-name="Kutonen" tvg-logo="https://i.imgur.com/4giVyxb.png" tvg-country="FI" group-title="Finland",Kutonen
 https://live-fi.tvkaista.net/kutonen/live.m3u8?src=freetv
@@ -1362,7 +1362,7 @@ https://streaming.nartv.fi/live/ngrp:NAR_TV.stream_all/playlist.m3u8
 https://onnitv.digitacdn.net/live/ott/onnitv/playlist.m3u8
 #EXTINF:-1 tvg-id="KotiTV.fi" tvg-name="OnniTV" tvg-logo="https://i.imgur.com/HzILf2H.png" tvg-country="FI" group-title="Finland",OnniTV
 https://onnitv.digitacdn.net/live/ott/onnitv/playlist.m3u8?organizationId=83459409&suiteItemId=83459780
-#EXTINF:-1 tvg-id="PeopleAreAwesome.us@SD" group-title="Finland",People are Awesome (720p)
+#EXTINF:-1 tvg-id="People.are.Awesome.us" group-title="Finland",People are Awesome (720p)
 https://jukin-peopleareawesome-2-fi.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Star.Channel.fi" group-title="Finland",STAR Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
@@ -1688,7 +1688,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.
 http://88.212.7.14/live/esp2_hun/index.m3u8
 #EXTINF:-1 tvg-id="EvandisGospelTV.fr@SD" group-title="France",Evandis Gospel TV (1080p)
 https://evandis.streamakaci.tv/str_evandis_evandis/str_evandis_multi/playlist.m3u8
-#EXTINF:-1 tvg-id="FailArmy.us@US" group-title="France",FailArmy (720p)
+#EXTINF:-1 tvg-id="FailArmy.us" group-title="France",FailArmy (720p)
 https://jmp2.uk/plu-5f8ecd9169d2d4000864a974.m3u8
 #EXTINF:-1 group-title="France",Faites entrer l'accusé
 https://jmp2.uk/plu-662a622b5e2370000800f392.m3u8
@@ -2684,7 +2684,7 @@ https://hls1.wtnet.de/noa4hh/apple/wifi6500.m3u8
 https://hls1.wtnet.de/noa4/apple/wifi6500.m3u8
 #EXTINF:-1 tvg-id="NordTV24.de@HD" tvg-logo="https://mvstream.nordtv24.eu/wp-content/uploads/2026/03/cropped-Unbenannt-1.jpeg" group-title="Germany",NordTV24 (1080p)
 https://live.nordtv24.eu/live_ntv24_b08e4fc321864e90/index.m3u8
-#EXTINF:-1 tvg-id="nrwision.de" group-title="Germany",NRWision (1080p)
+#EXTINF:-1 tvg-id="NRWision.de@SD" group-title="Germany",NRWision (1080p)
 https://fms.nrwision.de/live/ngrp:livestreamHD.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="OberpfalzTV.de" group-title="Germany",Oberpfalz TV (1080p)
 https://oberpfalztv.iptv-playoutcenter.de/oberpfalztv/oberpfalztv.stream_1/playlist.m3u8
@@ -2937,7 +2937,7 @@ https://jmp2.uk/plu-69776ce979545c21a1220bff.m3u8
 https://mainstreamstarkefrauen-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Germany",Stromberg
 https://jmp2.uk/plu-686cff3224918d4300fa542b.m3u8
-#EXTINF:-1 tvg-id="Strongman.us@Germany" group-title="Germany",Strongman Champions League (720p)
+#EXTINF:-1 tvg-id="Strongman.Champions.League.us" group-title="Germany",Strongman Champions League (720p)
 https://rightsboosterltd-scl-2-eu.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Germany",Swamp People
 https://jmp2.uk/plu-691491c6bb69fb3258c3524a.m3u8
@@ -3010,7 +3010,7 @@ https://amg00056-amg00056c7-rakuten-de-3245.playouts.now.amagi.tv/playlist.m3u8
 https://amg00056-amg00056c15-rakuten-it-3241.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Germany",Vier Frauen und ein Todesfall
 https://jmp2.uk/plu-69b0160da9b840a456a11b4a.m3u8
-#EXTINF:-1 tvg-id="VolksmusikTV.de" group-title="Germany",Volksmusik TV (1080p)
+#EXTINF:-1 tvg-id="VolksmusikTV.de@SD" group-title="Germany",Volksmusik TV (1080p)
 https://vmtv.iptv-playoutcenter.de/vmtv/vmtv1/playlist.m3u8
 #EXTINF:-1 tvg-id="VOX.de" group-title="Germany",VOX
 https://dash4.antik.sk/live/test_vox_tizen/playlist.m3u8
@@ -3034,7 +3034,7 @@ https://amg00353-amg00353c28-rakuten-us-4895.playouts.now.amagi.tv/playlist.m3u8
 https://jmp2.uk/plu-697a0577f9c3aa5a215a4ef8.m3u8
 #EXTINF:-1 tvg-id="WorldofFreesports.de@SD" group-title="Germany",World of Freesports (1080p)
 https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="WorldPokerTour.us@Germany" group-title="Germany",World Poker Tour
+#EXTINF:-1 tvg-id="World.Poker.Tour.us" group-title="Germany",World Poker Tour
 https://jmp2.uk/plu-5ad9b7aae738977e2c312132.m3u8
 #EXTINF:-1 group-title="Germany",X-Factor: Das Unfassbare
 https://jmp2.uk/plu-642d7e029189ce0008958af5.m3u8
@@ -3512,7 +3512,7 @@ http://88.212.7.14/live/test_super_tv2_hungary_1200_atk/playlist.m3u8
 https://cloudfront44.lexanetwork.com:1344/relay01/livestream004.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TataiTV.hu@SD" group-title="Hungary",Tatai TV (1080p)
 https://cloudfront44.lexanetwork.com:1344/relay01/broadcast006.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="Telepaks.hu" group-title="Hungary",TelePaks (396p)
+#EXTINF:-1 tvg-id="TelePaks.hu@SD" group-title="Hungary",TelePaks (396p)
 https://cloudfront44.lexanetwork.com:1344/relay02/livestream004.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TheFishingHuntingChannel.hu@SD" group-title="Hungary",The Fishing & Hunting Channel
 http://88.212.7.14/live/test_fishing_hunting/playlist.m3u8
@@ -3615,7 +3615,7 @@ http://41.180.140.146:4200/bysid/2117
 https://live.rte.ie/live/a/channel1/channel1.isml/channel1.m3u8
 #EXTINF:-1 tvg-id="RTE2.ie" tvg-name="RTÉ2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/1/11/RT%C3%892_logo.svg/500px-RT%C3%892_logo.svg.png" tvg-country="IE" group-title="Ireland",RTÉ2
 https://live.rte.ie/live/a/channel2/channel2.isml/channel2.m3u8
-#EXTINF:-1 tvg-id="SkyNews.ie" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1404.png" group-title="Ireland",Sky News
+#EXTINF:-1 tvg-id="SkyNews.ie@HD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1404.png" group-title="Ireland",Sky News
 https://dash4.antik.sk/live/test_skynews/playlist.m3u8
 #EXTINF:-1 tvg-id="spin1038.com" tvg-name="Spin 103.8" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2e/Spin_400x400.png" tvg-country="IE" group-title="Ireland",Spin 103.8
 https://live-bauerie.sharp-stream.com/SP
@@ -3831,9 +3831,9 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_it/live.livx/playli
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_it/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Italy",Extreme Makeover Home Edition
 https://jmp2.uk/plu-6661739641af6400080cd8f1.m3u8
-#EXTINF:-1 tvg-id="FailArmy.us@Italy" group-title="Italy",Failarmy
+#EXTINF:-1 tvg-id="FailArmy.us" group-title="Italy",Failarmy
 https://failarmy-international-it.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="FailArmy.us@US" group-title="Italy",FailArmy (720p)
+#EXTINF:-1 tvg-id="FailArmy.us" group-title="Italy",FailArmy (720p)
 https://jmp2.uk/plu-608014d19a26320007c92ab6.m3u8
 #EXTINF:-1 tvg-id="FanoTV.it@SD" tvg-name="Fano Tv" tvg-logo="https://i.imgur.com/orqEzJ6.png" tvg-country="IT" group-title="Italy",Fano Tv
 https://diretta.arcapuglia.it:8080/live/fanotv/index.m3u8
@@ -3926,7 +3926,7 @@ https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8
 https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/chunklist_w774879328.m3u8
 #EXTINF:-1 tvg-id="IuniorTV.it@SD" group-title="Italy",Iunior TV (720p) [Not 24/7]
 https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/playlist.m3u8
-#EXTINF:-1 tvg-id="JustforLaughsGags.us@SD" group-title="Italy",Just for Laughs GAGS (720p)
+#EXTINF:-1 tvg-id="Just.For.Laughs.Gags.us" group-title="Italy",Just for Laughs GAGS (720p)
 https://jmp2.uk/plu-6093f48c95132a00075fd859.m3u8
 #EXTINF:-1 tvg-id="K2.it@SD" tvg-logo="https://i.imgur.com/T1E8rFF.png" group-title="Italy",K2 (Italy) (1080p)
 http://edge01.cdn.omxx.net/live/it/it/unit/k2/index.m3u8
@@ -4054,7 +4054,7 @@ https://600f07e114306.streamlock.net/PadrePioTV/livestream/playlist.m3u8
 https://stream.paroledivita.org/paroledivita.m3u8
 #EXTINF:-1 tvg-name="Partenope Tv" tvg-logo="https://i.imgur.com/FtuWkj1.png" tvg-country="IT" group-title="Italy",Partenope Tv
 https://diretta.arcapuglia.it:8080/live/partenope/index.m3u8
-#EXTINF:-1 tvg-id="PeopleAreAwesome.us@SD" group-title="Italy",People are Awesome
+#EXTINF:-1 tvg-id="People.are.Awesome.us" group-title="Italy",People are Awesome
 https://jukin-peopleareawesome-2-it.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PescaeCaccia.it@SD" group-title="Italy",Pesca e Caccia (720p)
 http://102.129.186.182:81/pescacaccia/index.m3u8
@@ -4752,7 +4752,7 @@ https://5f22d76e220e1.streamlock.net/vintageradiotv/vintageradiotv/playlist.m3u8
 https://live02-seg.msr.cdn.mediaset.net/live/ch-ew/ew-clr.isml/index.m3u8
 #EXTINF:-1 group-title="Italy",Wicked Tuna
 https://jmp2.uk/plu-67c832cc9b53325ee16fb899.m3u8
-#EXTINF:-1 tvg-id="WorldPokerTour.us@US" group-title="Italy",World Poker Tour
+#EXTINF:-1 tvg-id="World.Poker.Tour.us" group-title="Italy",World Poker Tour
 https://jmp2.uk/plu-608016e446d73500075ea7e0.m3u8
 #EXTINF:-1 tvg-id="YuGiOh.us@SD" group-title="Italy",Yu-Gi-Oh!
 https://jmp2.uk/plu-63eb82e24e83e70008ab735f.m3u8
@@ -4813,7 +4813,7 @@ https://streamer20.multimedia.blue/Eltrona/DudelangeTV/playlist.m3u8
 https://stream.eldo.lu/data/live/tele/eldotv/1080p.m3u8
 #EXTINF:-1 tvg-id="GrjngoWesternMovies.de@SD" group-title="Luxembourg",Grjngo Western Movies (720p)
 https://amogonetworx-grjngo-3-lu.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="JustforLaughsGags.us@SD" group-title="Luxembourg",Just For Laughs Gags (720p)
+#EXTINF:-1 tvg-id="Just.For.Laughs.Gags.us" group-title="Luxembourg",Just For Laughs Gags (720p)
 https://distributionsjustepourrire-justforlaughsgags-1-lu.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="LuxembourgGlobalRadioTV.lu@HD" group-title="Luxembourg",Luxembourg Global Radio TV (1080p)
 https://stream.globalradio.lu/lgr/index.m3u8
@@ -4924,7 +4924,7 @@ https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv2&output=playlist.m3u8&pro
 https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv3&output=playlist.m3u8&protocol=https&service=wowza&type=live
 #EXTINF:-1 tvg-id="DTVOssBernheze.nl@SD" group-title="Netherlands",DTV Oss & Bernheze (1080p)
 https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv1&output=playlist.m3u8&protocol=https&service=wowza&type=live
-#EXTINF:-1 tvg-id="FailArmy.us@US" group-title="Netherlands",Failarmy International
+#EXTINF:-1 tvg-id="FailArmy.us" group-title="Netherlands",Failarmy International
 https://failarmy-international-nl.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="FashionBox.nl@SD" group-title="Netherlands",FashionBox
 https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
@@ -4993,7 +4993,7 @@ https://amg00861-amg00861c11-rlaxx-uk-3950.playouts.now.amagi.tv/playlist.m3u8
 https://amg00861-amg00861c6-rlaxx-uk-3951.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="JinTV.nl@SD" group-title="Netherlands",Jin TV
 https://live.jintv.org/medialive/jintv.m3u8
-#EXTINF:-1 tvg-id="JustforLaughsGags.us@SD" group-title="Netherlands",Just For Laughs Gags (720p)
+#EXTINF:-1 tvg-id="Just.For.Laughs.Gags.us" group-title="Netherlands",Just For Laughs Gags (720p)
 https://distributionsjustepourrire-justforlaughsgags-1-nl.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="KempenTV.nl@SD" group-title="Netherlands",KempenTV (480p)
 http://ms7.mx-cd.net/tv/Omroep_de_Kempen.smil/playlist.m3u8
@@ -5079,7 +5079,7 @@ https://d1xcc1603wntzx.cloudfront.net/nlpo/clr-nlpo/oogtv/index.m3u8
 https://ms2.mx-cd.net/tv/141-573555/OPEN_Rotterdam.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ORTSTV.nl@SD" group-title="Netherlands",ORTS (480p) [Not 24/7]
 https://ms7.mx-cd.net/tv/200-1006554/ORTS_TV.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="PeopleAreAwesome.us@SD" group-title="Netherlands",People are Awesome (720p)
+#EXTINF:-1 tvg-id="People.are.Awesome.us" group-title="Netherlands",People are Awesome (720p)
 https://jukin-peopleareawesome-2-nl.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PodiumTV.nl@SD" group-title="Netherlands",Podium.TV (1080p) [Not 24/7]
 https://rrr.sz.xlcdn.com/?account=ndc_mediagroep&file=NDC1&output=playlist.m3u8&service=wowza&type=live
@@ -5369,9 +5369,9 @@ https://jmp2.uk/plu-61c1de93244e500007581d69.m3u8
 https://jmp2.uk/plu-697b5a6c9567bf7b5f71a350.m3u8
 #EXTINF:-1 tvg-id="MTVExOnTheBeach.se@NO" group-title="Norway",Ex On The Beach
 https://jmp2.uk/plu-61c1d66518447e000717e4c2.m3u8
-#EXTINF:-1 tvg-id="FailArmy.us@US" group-title="Norway",FailArmy (720p)
+#EXTINF:-1 tvg-id="FailArmy.us" group-title="Norway",FailArmy (720p)
 https://jmp2.uk/plu-61781077929e930007c194ee.m3u8
-#EXTINF:-1 tvg-id="FailArmy.us@US" group-title="Norway",Failarmy International (720p)
+#EXTINF:-1 tvg-id="FailArmy.us" group-title="Norway",Failarmy International (720p)
 https://failarmy-international-no.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="FamilyTies.se@NO" group-title="Norway",Family Ties
 https://jmp2.uk/plu-654a4f7bf9cc8200086877d5.m3u8
@@ -5433,9 +5433,9 @@ https://jmp2.uk/plu-64424b21e1979c0008379681.m3u8
 https://jmp2.uk/plu-6728c87cc7626f0008b28149.m3u8
 #EXTINF:-1 tvg-id="JudgeJudy.se@NO" group-title="Norway",Judge Judy
 https://jmp2.uk/plu-6380c428dd0f47000799907c.m3u8
-#EXTINF:-1 tvg-id="JustforLaughsGags.us@SD" group-title="Norway",Just for Laughs GAGS (720p)
+#EXTINF:-1 tvg-id="Just.For.Laughs.Gags.us" group-title="Norway",Just for Laughs GAGS (720p)
 https://jmp2.uk/plu-61781878a3580d0008967df8.m3u8
-#EXTINF:-1 tvg-id="JustforLaughsGags.us@SD" group-title="Norway",Just For Laughs Gags (720p)
+#EXTINF:-1 tvg-id="Just.For.Laughs.Gags.us" group-title="Norway",Just For Laughs Gags (720p)
 https://distributionsjustepourrire-justforlaughsgags-1-no.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Kanal10Norway.no" tvg-name="Kanal 10 Norge" tvg-logo="https://i.imgur.com/2fOcZfK.png" tvg-country="NO" group-title="Norway",Kanal 10 Norge Ⓨ
 https://www.youtube.com/c/Kanal10Norge/live
@@ -5483,7 +5483,7 @@ https://jmp2.uk/plu-61c1df62b7672a0007b6c9ba.m3u8
 https://jmp2.uk/plu-6728d30cdaad7f000881d979.m3u8
 #EXTINF:-1 tvg-id="NordiskkrimfraViaplay.se@NO" group-title="Norway",Nordisk krim fra Viaplay
 https://jmp2.uk/plu-64eca23c9c1e390008524ae6.m3u8
-#EXTINF:-1 tvg-id="Nosey.us@US" group-title="Norway",Nosey
+#EXTINF:-1 tvg-id="Nosey.us" group-title="Norway",Nosey
 https://jmp2.uk/plu-619e279d45b45d0007a8d839.m3u8
 #EXTINF:-1 tvg-id="NRK1.no" tvg-logo="https://i.imgur.com/9tj8ds7.png" group-title="Norway",NRK1 (720p)
 http://185.19.191.171:8090/NRK1/index.m3u8
@@ -5495,7 +5495,7 @@ https://jmp2.uk/plu-63dbe78051f5d000083e9249.m3u8
 https://jmp2.uk/plu-62cd9f1cda044a00077b8f41.m3u8
 #EXTINF:-1 tvg-id="ParadiseHotel.se@NO" group-title="Norway",Paradise Hotel
 https://jmp2.uk/plu-61c1db901346480007b7c345.m3u8
-#EXTINF:-1 tvg-id="PeopleAreAwesome.us@SD" group-title="Norway",People are Awesome (720p)
+#EXTINF:-1 tvg-id="People.are.Awesome.us" group-title="Norway",People are Awesome (720p)
 https://jukin-peopleareawesome-2-no.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PGATour.us@SD" group-title="Norway",PGA TOUR (720p)
 https://jmp2.uk/plu-66c86fff9ba9e800080d8ebe.m3u8
@@ -5647,7 +5647,7 @@ https://jmp2.uk/plu-62a0ae8b2241f500073e0925.m3u8
 https://jmp2.uk/plu-62beb7d7fbf54600076abc7b.m3u8
 #EXTINF:-1 group-title="Norway",World of Love Island
 https://jmp2.uk/plu-6440f6e25a0cd500083b1ca4.m3u8
-#EXTINF:-1 tvg-id="WorldPokerTour.us@US" group-title="Norway",World Poker Tour
+#EXTINF:-1 tvg-id="World.Poker.Tour.us" group-title="Norway",World Poker Tour
 https://jmp2.uk/plu-61781254560f2e00071b78ce.m3u8
 #EXTINF:-1 tvg-id="4FUNKIDS.pl" group-title="Poland",4 Fun Kids
 https://stream.4fun.tv:8889/hd/kids_hd_high.m3u8
@@ -5699,7 +5699,7 @@ http://185.227.34.179:8080/disney-xd/index.m3u8
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883008
 #EXTINF:-1 tvg-id="Euronews.pl" group-title="Poland",Euronews (720p)
 https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8
-#EXTINF:-1 tvg-id="FailArmy.us@Poland" group-title="Poland",Fail Army (720p)
+#EXTINF:-1 tvg-id="FailArmy.us" group-title="Poland",Fail Army (720p)
 https://bd93cfed.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZhaWxBcm15X0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl@Romania" group-title="Poland",FILMBOX+ Comedy Romania
 https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8
@@ -5757,7 +5757,7 @@ https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg0
 https://lightning-now90s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-now90s-rakuten/CDN/playlist.m3u8
 #EXTINF:-1 tvg-id="ParamountNetwork.pl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png" group-title="Poland",Paramount Network (Poland) (1080p)
 http://edge01.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8
-#EXTINF:-1 tvg-id="PeopleAreAwesome.us@Poland" group-title="Poland",People Are Awesome (720p)
+#EXTINF:-1 tvg-id="People.are.Awesome.us" group-title="Poland",People Are Awesome (720p)
 https://3ab76e42.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1Blb3BsZUFyZUF3ZXNvbWVfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="PFLMMA.us@SD" group-title="Poland",PFL MMA (720p)
 https://a883593c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1BGTE1NQV9ITFM/playlist.m3u8
@@ -5887,7 +5887,7 @@ https://stream.twoja.tv/ttv_hls/live_720p/index.m3u8
 https://da9c49fa.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLXBsX1ZpYXNhdEV4cGxvcmVfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="wPolsce.pl.pl" group-title="Poland",W Polsce PL (720p)
 https://str.onnetwork.tv/hls/onnet-358726_hi/index.m3u8
-#EXTINF:-1 tvg-id="WeatherSpy.us@Poland" group-title="Poland",Weather Spy (720p)
+#EXTINF:-1 tvg-id="Weather.Spy.us" group-title="Poland",Weather Spy (720p)
 https://beaece44.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1dlYXRoZXJTcHlfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="wedotvAuta.pl@FAST" group-title="Poland",wedotv Auta (480p)
 https://amg00735-amg00735c57-rakuten-de-10677.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00735-videosolutionsagfast-wedotvauta-rakutende/cb553d1e726c678e9cd43d67d3ef42a0df2416fc087a8d6933fb4b926bc10f41f4e2a581b212bb785d9914ce1c553f080132c0099c3a0bc6da73b6512d6c6021c9c3ed64d89d1b17b2c8797368e62c4119e10f11d93b53309dbb1858dd68ec2b005ebb0d6f577fdcec0fac6b5ac58402967a7c82fc8e68312f5e56cd543fa29a7c9b1f0f5d65e94693d1605aa34f1abbd31c9df63d81b2a13ebedf52bbc33eabe7b5c98c50d7acad5b3ef4ac466f6f236f8a816ed1b835750fce1b5bcd2552213354fcac85f74f76ee2d250ca9b29fe635ad50a6fd540358406cb1d865a44989e5902bf9691a80e7d6fa575336b4c1145626b2f6a19dc1d352d742d6adf3d47f7098b94136178925f92c2f2a9ff4cf54d5954ed69b2c87bd651863808353c1cce6daa1e0c40abb20c9ccfbd76c16172d5442a054b09f6bd4319229fc975d712e202ecabb5bc094d65734102dd7d6249b797c8cd5808dd01935b0163c5fe665cb52062ced3a686eea24fdda11638b2f06807751d65737894ef9f81cfda8d5e00c58e48e91a29ebd7f4ba5b486210eed8f29b009af85251fe39768f8/106/426x240_611520/index.m3u8
@@ -5895,7 +5895,7 @@ https://amg00735-amg00735c57-rakuten-de-10677.playouts.now.amagi.tv/ts-eu-w1-n2/
 https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BilliardsTV/playlist.m3u8
 #EXTINF:-1 tvg-id="WorldofFreesports.de@Poland" group-title="Poland",World of Freesports (1080p)
 https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-mainstreammediafreesportsintl-rakuten/CDN/master.m3u8
-#EXTINF:-1 tvg-id="WorldPokerTour.us@Poland" group-title="Poland",World Poker Tour (1080p)
+#EXTINF:-1 tvg-id="World.Poker.Tour.us" group-title="Poland",World Poker Tour (1080p)
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/playlist.m3u8?ads.xumo_channelId=88883102
 #EXTINF:-1 tvg-id="ZNation.us@SD" group-title="Poland",Z Nation
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883098
@@ -7130,7 +7130,7 @@ https://dash4.antik.sk/live/test_france24_france/playlist.m3u8
 https://dash3.antik.sk/live/test_france24_eng/playlist.m3u8
 #EXTINF:-1 tvg-id="FREEDOM.ua@SD" group-title="Slovakia",FREEDOM
 https://dash2.antik.sk/live/test_uatv/playlist.m3u8
-#EXTINF:-1 tvg-id="HAHATV.sk" group-title="Slovakia",HAHA TV
+#EXTINF:-1 tvg-id="HAHATV.sk@SD" group-title="Slovakia",HAHA TV
 https://dash3.antik.sk/live/test_haha_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="hrfernsehen.de@HD" group-title="Slovakia",hr-fernsehen HD
 https://dash4.antik.sk/live/test_hr_tizen/playlist.m3u8
@@ -7242,7 +7242,7 @@ https://dash4.antik.sk/live/test_tv9/playlist.m3u8
 https://dash4.antik.sk/live/test_tvp_info/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPPolonia.pl" group-title="Slovakia",TVP Polonia
 https://dash2.antik.sk/live/test_tvp_polonia/playlist.m3u8
-#EXTINF:-1 tvg-id="TVP.World.HD.pl" group-title="Slovakia",TVP World
+#EXTINF:-1 tvg-id="TVP.World.pl" group-title="Slovakia",TVP World
 https://dash2.antik.sk/live/test_tvp_world/playlist.m3u8
 #EXTINF:-1 tvg-id="TVT.sk" group-title="Slovakia",TVT (486p)
 https://5ca49f2417d90.streamlock.net/live/turzovka/playlist.m3u8
@@ -7524,7 +7524,7 @@ https://cdn1.etbon.eus/etb2on/index.mpd
 https://jmp2.uk/plu-60d3583ef310610007fb02b1.m3u8
 #EXTINF:-1 tvg-id="EWTNEspana.es@SD" tvg-logo="https://i.imgur.com/KvpMbkd.png" group-title="Spain",EWTN Espana (1080p)
 https://1211313014.rsc.cdn77.org/1211313014/index.m3u8
-#EXTINF:-1 tvg-id="FailArmy.us@US" group-title="Spain",FailArmy (720p)
+#EXTINF:-1 tvg-id="FailArmy.us" group-title="Spain",FailArmy (720p)
 https://jmp2.uk/plu-5f1abf5fafb5ee0007d4d0ca.m3u8
 #EXTINF:-1 tvg-id="FIFAPlus.uk@English" group-title="Spain",FIFA+ (720p)
 https://jmp2.uk/plu-660c29f80cd4630008f1547c.m3u8
@@ -7682,7 +7682,7 @@ https://cloudvideo.servers10.com:8081/8116/index.m3u8
 https://jmp2.uk/plu-680ba8992472a7200a183eb5.m3u8
 #EXTINF:-1 tvg-id="ParamountNetworkdePlutoTV.de@ES" group-title="Spain",Paramount Network de Pluto TV
 https://jmp2.uk/plu-68d566603d3a9580eb461251.m3u8
-#EXTINF:-1 tvg-id="PeopleAreAwesome.us@SD" group-title="Spain",People are Awesome
+#EXTINF:-1 tvg-id="People.are.Awesome.us" group-title="Spain",People are Awesome
 https://jukin-peopleareawesome-2-es.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Pequeradio.es@SD" tvg-logo="https://i.imgur.com/BNqZwxS.png" group-title="Spain",Pequeradio (1080p)
 https://vps-9f1e2662.vps.ovh.net/hls/antenitatv.m3u8
@@ -7956,7 +7956,7 @@ https://jmp2.uk/plu-62568a94ed1f380007b0211f.m3u8
 https://jmp2.uk/plu-604f8125c6669b00077f7699.m3u8
 #EXTINF:-1 tvg-id="Wonder.uk@SD" group-title="Spain",Wonder (1080p)
 https://lds-wonder-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="WorldPokerTour.us@US" group-title="Spain",World Poker Tour
+#EXTINF:-1 tvg-id="World.Poker.Tour.us" group-title="Spain",World Poker Tour
 https://jmp2.uk/plu-6080381ab7c9ea00074ec64c.m3u8
 #EXTINF:-1 tvg-id="XaloaTelebista.es@SD" tvg-logo="https://i.imgur.com/buitZQD.png" group-title="Spain",Xaloa Telebista (1080p)
 https://streaming.mediacast.pro/live/xaloa/playlist.m3u8
@@ -8102,9 +8102,9 @@ https://jmp2.uk/plu-697b5be36dc3c71eb14d728a.m3u8
 https://jmp2.uk/plu-61c09072a09bbe00078f5692.m3u8
 #EXTINF:-1 tvg-id="ExpressenTV.se@SD" group-title="Sweden",Expressen TV (1080p)
 https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx2/playlist.m3u8
-#EXTINF:-1 tvg-id="FailArmy.us@US" group-title="Sweden",FailArmy
+#EXTINF:-1 tvg-id="FailArmy.us" group-title="Sweden",FailArmy
 https://jmp2.uk/plu-6178037c35922000072a2ff5.m3u8
-#EXTINF:-1 tvg-id="FailArmy.us@US" group-title="Sweden",Failarmy International
+#EXTINF:-1 tvg-id="FailArmy.us" group-title="Sweden",Failarmy International
 https://failarmy-international-se.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="FamilyTies.se@SE" group-title="Sweden",Family Ties
 https://jmp2.uk/plu-654a510d986ad20008a45874.m3u8
@@ -8168,9 +8168,9 @@ https://jmp2.uk/plu-64424c1be94c380008d0a98c.m3u8
 https://jmp2.uk/plu-6728c8b45534bb0008b31f35.m3u8
 #EXTINF:-1 tvg-id="JudgeJudy.se@SE" group-title="Sweden",Judge Judy
 https://jmp2.uk/plu-6380c4ab81c8d2000790fbf3.m3u8
-#EXTINF:-1 tvg-id="JustforLaughsGags.us@SD" group-title="Sweden",Just for Laughs GAGS (720p)
+#EXTINF:-1 tvg-id="Just.For.Laughs.Gags.us" group-title="Sweden",Just for Laughs GAGS (720p)
 https://jmp2.uk/plu-61780ce4c215ad0007a66ab2.m3u8
-#EXTINF:-1 tvg-id="JustforLaughsGags.us@SD" group-title="Sweden",Just For Laughs Gags (720p)
+#EXTINF:-1 tvg-id="Just.For.Laughs.Gags.us" group-title="Sweden",Just For Laughs Gags (720p)
 https://distributionsjustepourrire-justforlaughsgags-1-se.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="[KANAL10].Kanal.10.se" tvg-name="Kanal 10 Sverige" tvg-logo="https://i.imgur.com/vlh699v.png" tvg-country="SE" group-title="Sweden",Kanal 10 Sverige
 https://rrr.sz.xlcdn.com/?account=cn_kanal10media&file=live_transcoded&type=live&service=wowza&protocol=https&output=playlist.m3u8
@@ -8238,7 +8238,7 @@ http://edge02.cdn.omxx.net/live/se/se/nat_geo/nat_geo/index.m3u8
 https://amg00090-blueantmedia-naturetime-samsungse-axgcn.amagi.tv/playlist/amg00090-blueantmedia-naturetime-samsungse/playlist.m3u8
 #EXTINF:-1 tvg-id="NonStopKungFu.se@SE" group-title="Sweden",NonStop Kung Fu
 https://jmp2.uk/plu-6728d33f030a2c0008edf4be.m3u8
-#EXTINF:-1 tvg-id="Nosey.us@US" group-title="Sweden",Nosey
+#EXTINF:-1 tvg-id="Nosey.us" group-title="Sweden",Nosey
 https://jmp2.uk/plu-619e4833244e500007564d5a.m3u8
 #EXTINF:-1 tvg-id="NOW80s.uk" group-title="Sweden",Now 80s (1080p)
 https://lightning-now80s-samsungse.amagi.tv/playlist.m3u8
@@ -8252,7 +8252,7 @@ https://jmp2.uk/plu-62cdad7b5c38c00007f566c2.m3u8
 https://jmp2.uk/plu-6380c73f76e43f000721f73b.m3u8
 #EXTINF:-1 tvg-id="ParadiseHotel.se@SE" group-title="Sweden",Paradise Hotel
 https://jmp2.uk/plu-61c18e1e0cd4cc00076bc4b3.m3u8
-#EXTINF:-1 tvg-id="PeopleAreAwesome.us@SD" group-title="Sweden",People are Awesome
+#EXTINF:-1 tvg-id="People.are.Awesome.us" group-title="Sweden",People are Awesome
 https://jukin-peopleareawesome-2-se.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PGATour.us@SD" group-title="Sweden",PGA TOUR (720p)
 https://jmp2.uk/plu-66c86fed85e28d0008f8a9ec.m3u8
@@ -8478,7 +8478,7 @@ https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01415-waterbearnetwor-waterbear-sam
 https://jmp2.uk/plu-62beb0de371e6c000775930c.m3u8
 #EXTINF:-1 group-title="Sweden",World of Love Island (720p)
 https://jmp2.uk/plu-6440f73ee94c380008ccddc8.m3u8
-#EXTINF:-1 tvg-id="WorldPokerTour.us@US" group-title="Sweden",World Poker Tour
+#EXTINF:-1 tvg-id="World.Poker.Tour.us" group-title="Sweden",World Poker Tour
 https://jmp2.uk/plu-617805a67267650007573ffd.m3u8
 #EXTINF:-1 tvg-id="XploreTV.us@SD" group-title="Sweden",Xplore (1080p)
 https://amg00111-hearstmediaprod-xploreintlse-samsungse-lvo6s.amagi.tv/playlist/amg00111-hearstmediaprod-xploreintlse-samsungse/playlist.m3u8
@@ -8817,9 +8817,9 @@ http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8
 http://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="24Kanal.ua@SD" group-title="Ukraine",24 Kanal (720p)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/news24-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="Москва-24.[RU].ua" group-title="Ukraine",24 Канал (1080p)
+#EXTINF:-1 tvg-id="Беларусь.24.[CIS].ua" group-title="Ukraine",24 Канал (1080p)
 https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="36,6.TV.[UA-RU].ua" group-title="Ukraine",36.6 TV
+#EXTINF:-1 tvg-id="36,6.TV.[UA-UA].ua" group-title="Ukraine",36.6 TV
 https://dash2.antik.sk/live/test_tridsatsest_hd_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="ApostropheTV.ua@SD" group-title="Ukraine",Apostrophe TV (1080p)
 #EXTVLCOPT:http-user-agent=curl/8.16.0
@@ -8840,7 +8840,7 @@ https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8
 https://ext.cdn.nashnet.tv/228.0.0.138/index.m3u8
 #EXTINF:-1 tvg-id="Cherniveckiypromin.ua@SD" group-title="Ukraine",Cherniveckiy promin (720p)
 https://langate.tv/promin/live_720/index.m3u8
-#EXTINF:-1 tvg-id="Cine+.[UA-RU].ua" group-title="Ukraine",Cine+
+#EXTINF:-1 tvg-id="Cine+.[UA-UA].ua" group-title="Ukraine",Cine+
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://777905.live.tvstitch.com/playlist.m3u8?source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2gzMy90cmFja3MtdjJhMS9tb25vLm0zdTg%2FbGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDc1MjM2MiZzdD12bmp2elZKY2JtUndKMkFzY1l0UWpR&master=567
@@ -8848,11 +8848,11 @@ http://777905.live.tvstitch.com/playlist.m3u8?source=aHR0cDovLzE3Ni4xMjIuMTAzLjU
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://777905.live.tvstitch.com/playlist.m3u8?source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDAvdHJhY2tzLXYyYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI3NDUmc3Q9cVZaQ3Vpd2l3UzEwLW1tMzEwMktDZw%3D%3D&master=539
-#EXTINF:-1 tvg-id="Cine+.Kids.[UA-RU].ua" group-title="Ukraine",Cine+ Kids
+#EXTINF:-1 tvg-id="Cine+.Kids.HD.[UA-UA].ua" group-title="Ukraine",Cine+ Kids
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://777905.live.tvstitch.com/playlist.m3u8?source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNzUvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI5MDYmc3Q9TUtpMWlxbmN6NGFDdjRrdmN0TkVtUQ%3D%3D&master=540
-#EXTINF:-1 tvg-id="Cine+.Legend.[UA-UA].ua" group-title="Ukraine",Cine+ Legend
+#EXTINF:-1 tvg-id="Cine+.Legend.[UA-RU].ua" group-title="Ukraine",Cine+ Legend
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://777905.live.tvstitch.com/playlist.m3u8?source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoMzQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI2Mzgmc3Q9RHdRc3AyN2l6V3J1dllqUEZ5aS1yUQ%3D%3D&master=568
@@ -8869,11 +8869,11 @@ https://ext.cdn.nashnet.tv/228.0.1.60/index.m3u8
 https://api-tv.ipnet.ua/api/v1/manifest/2118742594.m3u8
 #EXTINF:-1 tvg-id="EspresoTV.ua@SD" group-title="Ukraine",Espreso TV (1080p)
 https://dash2.antik.sk/live/test_espresso/playlist.m3u8
-#EXTINF:-1 tvg-id="FILMUADrama.HD.[UA-UA].ua" group-title="Ukraine",FilmUADrama
+#EXTINF:-1 tvg-id="FILMUADrama.Европа.[UA-RU].ua" group-title="Ukraine",FilmUADrama
 https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="FREEDOM.ua@SD" group-title="Ukraine",FREEDOM (1080p)
 https://dash4.antik.sk/live/test_uatv/playlist.m3u8
-#EXTINF:-1 tvg-id="Happy.Radio.TV.[UA-UA].ua" group-title="Ukraine",Happy Radio TV (1080p)
+#EXTINF:-1 tvg-id="Happy.Radio.TV.[UA-RU].ua" group-title="Ukraine",Happy Radio TV (1080p)
 https://tv.mediacp.eu:8081/happyradio/index.m3u8
 #EXTINF:-1 tvg-id="HopeChannelUkraine.ua@SD" group-title="Ukraine",Hope Channel Ukraine
 #EXTVLCOPT:http-user-agent=curl/8.16.0
@@ -8886,9 +8886,9 @@ http://cdnua05.hls.tv/919/hls/8743361621b245838bee193c9ec28322/4835/stream.m3u8
 https://cdn15.live-tv.cloud/ua_infinitas_tv/inter-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="IRT.ua@SD" group-title="Ukraine",IRT (720p)
 https://stream.irt.ua/memfs/8fac7cbb-3356-4a03-bb77-4439b727ebd2.m3u8
-#EXTINF:-1 tvg-id="ITV.[UA-RU].ua" group-title="Ukraine",ITV (480p)
+#EXTINF:-1 tvg-id="ITV.[UA-UA].ua" group-title="Ukraine",ITV (480p)
 https://cdn10.live-tv.cloud/itvrv/abr-lq/playlist.m3u8
-#EXTINF:-1 tvg-id="ITV.[UA-RU].ua" group-title="Ukraine",ITV HD
+#EXTINF:-1 tvg-id="ITV.[UA-UA].ua" group-title="Ukraine",ITV HD
 http://cdn10.live-tv.od.ua:8081/itvrv/abr/playlist.m3u8
 #EXTINF:-1 tvg-id="IzmailTV.ua@SD" group-title="Ukraine",Izmail TV (384p)
 https://cdn10.live-tv.cloud/izod/izod-abr-lq/playlist.m3u8
@@ -8901,7 +8901,7 @@ https://dash2.antik.sk/live/test_kuskus_tv_atktv/playlist.m3u8
 https://ext.cdn.nashnet.tv/228.0.0.50/index.m3u8
 #EXTINF:-1 tvg-id="Mega.ua@SD" group-title="Ukraine",Mega (720p)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="Megogo.Music.[UA-RU].ua" group-title="Ukraine",Megogo Music
+#EXTINF:-1 tvg-id="Megogo.Music.[UA-UA].ua" group-title="Ukraine",Megogo Music
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.2.214/index.m3u8
 #EXTINF:-1 tvg-id="Muzvar.ua@SD" group-title="Ukraine",Muzvar (1080p)
@@ -8979,11 +8979,11 @@ http://777905.live.tvstitch.com/playlist.m3u8?source=aHR0cDovLzE3Ni4xMjIuMTAzLjU
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://777905.live.tvstitch.com/playlist.m3u8?source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2g0Ny90cmFja3MtdjFhMS9tb25vLm0zdTg%2FbGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDU5OTA0MiZzdD1tVWRSQVFvbDY4SHVMTEc2MENpeTFn&master=105
-#EXTINF:-1 tvg-id="Viasat.Kino.Comedy.HD.[EU].ua" group-title="Ukraine",Viasat Kino Comedy
+#EXTINF:-1 tvg-id="Viasat.Kino.Comedy.(на.укр.).[EU].ua" group-title="Ukraine",Viasat Kino Comedy
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://777905.live.tvstitch.com/playlist.m3u8?source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk4Mzcmc3Q9UzRPS1VZemNocmREQWhnSTJkTDJ5QQ%3D%3D&master=249
-#EXTINF:-1 tvg-id="Viasat.Kino.World.(на.укр.).[EU].ua" group-title="Ukraine",Viasat Kino World
+#EXTINF:-1 tvg-id="Viasat.Kino.World.[EU].ua" group-title="Ukraine",Viasat Kino World
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://777905.live.tvstitch.com/playlist.m3u8?source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDgvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk5NDcmc3Q9N3ROblpCZy02WTBka1RuekRIZjU0QQ%3D%3D&master=102
@@ -8999,7 +8999,7 @@ http://777905.live.tvstitch.com/playlist.m3u8?source=aHR0cDovLzE3Ni4xMjIuMTAzLjI
 http://cdnua05.hls.tv/946/hls/8743361621b245838bee193c9ec28322/3999/stream.m3u8
 #EXTINF:-1 tvg-id="Glas.ua@SD" group-title="Ukraine",Глас (576p)
 http://85.238.112.69:8811/hls_sec/239.0.4.18-.m3u8
-#EXTINF:-1 tvg-id="Москва-24.[RU].ua" tvg-name="Київ 24" tvg-logo="https://i.imgur.com/TVuCY4N.png" tvg-country="UA" group-title="Ukraine",Київ 24
+#EXTINF:-1 tvg-id="Беларусь.24.[CIS].ua" tvg-name="Київ 24" tvg-logo="https://i.imgur.com/TVuCY4N.png" tvg-country="UA" group-title="Ukraine",Київ 24
 https://ext.cdn.nashnet.tv/228.0.0.15/index.m3u8
 #EXTINF:-1 tvg-id="NTKTV.ua@SD" group-title="Ukraine",НТК ТВ (1080p) [Not 24/7]
 https://stream.ntktv.ua/s/ntk/ntk.m3u8
@@ -9011,7 +9011,7 @@ http://ftp.orbita.dn.ua/hls/orbita.m3u8
 http://91.194.79.46:8081/stream1/channel1/playlist.m3u8
 #EXTINF:-1 tvg-id="PervyygorodskoyOdessa.ua@SD" group-title="Ukraine",Первый Городской (Одесса) (576p)
 http://91.194.79.46:8081/stream2/channel2/playlist.m3u8
-#EXTINF:-1 tvg-id="УР1.(Перший.канал).[UA-RU].ua" group-title="Ukraine",СК1 Житомир
+#EXTINF:-1 tvg-id="К1.[UA-RU].ua" group-title="Ukraine",СК1 Житомир
 http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="SuspilneKropyvnytskyi.ua" tvg-name="Суспільне Kropyvnytskyi" tvg-logo="https://i.imgur.com/zzYJr87.png" tvg-country="UA" group-title="Ukraine",Суспільне Kropyvnytskyi
 http://cdnua05.hls.tv/650/hls/f62d71219200da4130d13b21d23fb23c/4788/stream.m3u8
@@ -9348,7 +9348,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playli
 https://9e7adb64.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9FdmlkZW5jZW9mRXZpbF9ITFM/playlist.m3u8
 #EXTINF:-1 group-title="United Kingdom",Evidence of Evil (720p)
 https://jmp2.uk/plu-64c37e47dac71b000809abab.m3u8
-#EXTINF:-1 tvg-id="FailArmy.us@UK" group-title="United Kingdom",FailArmy (720p)
+#EXTINF:-1 tvg-id="FailArmy.us" group-title="United Kingdom",FailArmy (720p)
 https://failarmy-international-gb.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="FaithWorldTV.uk" group-title="United Kingdom",Faith World TV (1080p)
 https://faithworldtv.abs.tv/1826926230/index.m3u8
@@ -9645,7 +9645,7 @@ https://cdn3.wowza.com/5/L1Uzd2FrbVlLRG1W/live/smil:nmtvuk.smil/playlist.m3u8
 https://amg00654-itv-amg00654c27-rakuten-uk-5295.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NoorTV.uk" group-title="United Kingdom",Noor TV (720p)
 https://sscsott.com/srt/noortvuk/index.m3u8
-#EXTINF:-1 tvg-id="Nosey.us@UK" group-title="United Kingdom",Nosey
+#EXTINF:-1 tvg-id="Nosey.us" group-title="United Kingdom",Nosey
 https://jmp2.uk/plu-5dc2ba1a9c91420009db4858.m3u8
 #EXTINF:-1 tvg-id="NOW70s.uk" group-title="United Kingdom",NOW 70's (720p)
 https://jmp2.uk/plu-64c37e710e086a0009e824ab.m3u8
@@ -9855,7 +9855,7 @@ https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
 https://d10c3fwb9yju0h.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="Strongman.us@UK" group-title="United Kingdom",Strongman (720p)
 https://rightsboosterltd-scl-1-eu.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Strongman.us@UK" group-title="United Kingdom",Strongman Champions League (720p)
+#EXTINF:-1 tvg-id="Strongman.Champions.League.us" group-title="United Kingdom",Strongman Champions League (720p)
 https://rightsboosterltd-scl-1-gb.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Survivor.us@SD" group-title="United Kingdom",Survivor (1080p)
 https://amg00627-banijaygroup-surviour-uk-samsunguk-uyz22.amagi.tv/playlist/amg00627-banijaygroup-survivor-samsunguk/playlist.m3u8
@@ -10004,9 +10004,9 @@ https://d1h8whhtg5u7om.cloudfront.net/WildPlanet_GB.m3u8
 https://d36nnn435goed2.cloudfront.net/WipeoutXtraPoweredbyBanijay_GB.m3u8
 #EXTINF:-1 tvg-id="Wonder.uk@SD" group-title="United Kingdom",Wonder (720p)
 https://wonder-samsung-uk.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="WorldPokerTour.us@UK" group-title="United Kingdom",World Poker Tour
+#EXTINF:-1 tvg-id="World.Poker.Tour.us" group-title="United Kingdom",World Poker Tour
 https://jmp2.uk/plu-5ad8d796e738977e2c31094a.m3u8
-#EXTINF:-1 tvg-id="WorldPokerTour.us@UK" group-title="United Kingdom",World Poker Tour (1080p)
+#EXTINF:-1 tvg-id="World.Poker.Tour.us" group-title="United Kingdom",World Poker Tour (1080p)
 https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-id="WorldWarTV.uk" group-title="United Kingdom",World War TV
 https://jmp2.uk/plu-6319ee0cf78bb10007ee5e6b.m3u8
