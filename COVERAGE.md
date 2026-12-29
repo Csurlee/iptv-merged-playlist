@@ -1,51 +1,51 @@
 # EPG coverage
 
-Built 2026-12-28 13:14 UTC. **1530 of 4873 playlist entries (31.4%)** have guide data; 1104 guide channels, 136562 programmes, 7 days ahead.
+Built 2026-12-29 12:39 UTC. **1352 of 4873 playlist entries (27.7%)** have guide data; 988 guide channels, 142359 programmes, 7 days ahead.
 
 | Country | Entries | With guide | % |
 |---|---:|---:|---:|
-| Albania | 23 | 13 | 57% |
+| Albania | 23 | 7 | 30% |
 | Andorra | 1 | 0 | 0% |
-| Austria | 36 | 22 | 61% |
-| Belarus | 18 | 3 | 17% |
+| Austria | 36 | 15 | 42% |
+| Belarus | 18 | 1 | 6% |
 | Belgium | 42 | 12 | 29% |
 | Bosnia and Herzegovina | 12 | 3 | 25% |
-| Bulgaria | 70 | 38 | 54% |
-| Croatia | 22 | 10 | 45% |
-| Cyprus | 13 | 2 | 15% |
-| Czech Republic | 103 | 82 | 80% |
-| Denmark | 245 | 14 | 6% |
+| Bulgaria | 70 | 36 | 51% |
+| Croatia | 22 | 16 | 73% |
+| Cyprus | 13 | 3 | 23% |
+| Czech Republic | 103 | 81 | 79% |
+| Denmark | 245 | 13 | 5% |
 | Estonia | 24 | 7 | 29% |
 | Faroe Islands | 2 | 0 | 0% |
 | Finland | 62 | 35 | 56% |
-| France | 433 | 158 | 36% |
-| Germany | 385 | 162 | 42% |
-| Greece | 97 | 54 | 56% |
-| Hungary | 121 | 73 | 60% |
+| France | 433 | 153 | 35% |
+| Germany | 385 | 102 | 26% |
+| Greece | 97 | 44 | 45% |
+| Hungary | 121 | 70 | 58% |
 | Iceland | 6 | 4 | 67% |
 | Ireland | 22 | 11 | 50% |
-| Italy | 561 | 118 | 21% |
+| Italy | 561 | 121 | 22% |
 | Kosovo | 8 | 0 | 0% |
-| Latvia | 6 | 6 | 100% |
-| Lithuania | 8 | 6 | 75% |
+| Latvia | 6 | 5 | 83% |
+| Lithuania | 8 | 5 | 62% |
 | Luxembourg | 12 | 3 | 25% |
-| Malta | 4 | 4 | 100% |
+| Malta | 4 | 3 | 75% |
 | Moldova | 18 | 2 | 11% |
 | Monaco | 3 | 1 | 33% |
-| Montenegro | 3 | 0 | 0% |
-| Netherlands | 165 | 71 | 43% |
+| Montenegro | 3 | 1 | 33% |
+| Netherlands | 165 | 27 | 16% |
 | North Macedonia | 14 | 4 | 29% |
-| Norway | 195 | 16 | 8% |
-| Poland | 123 | 65 | 53% |
-| Portugal | 38 | 15 | 39% |
+| Norway | 195 | 14 | 7% |
+| Poland | 123 | 56 | 46% |
+| Portugal | 38 | 17 | 45% |
 | Romania | 250 | 124 | 50% |
-| Russia | 253 | 26 | 10% |
-| Serbia | 32 | 25 | 78% |
-| Slovakia | 92 | 35 | 38% |
+| Russia | 253 | 29 | 11% |
+| Serbia | 32 | 26 | 81% |
+| Slovakia | 92 | 34 | 37% |
 | Slovenia | 1 | 1 | 100% |
-| Spain | 355 | 64 | 18% |
+| Spain | 355 | 55 | 15% |
 | Sweden | 250 | 41 | 16% |
 | Switzerland | 26 | 14 | 54% |
-| Turkey | 136 | 60 | 44% |
-| Ukraine | 100 | 29 | 29% |
-| United Kingdom | 483 | 97 | 20% |
+| Turkey | 136 | 51 | 38% |
+| Ukraine | 100 | 23 | 23% |
+| United Kingdom | 483 | 82 | 17% |
