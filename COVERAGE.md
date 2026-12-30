@@ -1,6 +1,6 @@
 # EPG coverage
 
-Built 2026-12-29 12:39 UTC. **1352 of 4873 playlist entries (27.7%)** have guide data; 988 guide channels, 142359 programmes, 7 days ahead.
+Built 2026-12-30 11:56 UTC. **1353 of 4873 playlist entries (27.8%)** have guide data; 989 guide channels, 140852 programmes, 7 days ahead.
 
 | Country | Entries | With guide | % |
 |---|---:|---:|---:|
@@ -8,7 +8,7 @@ Built 2026-12-29 12:39 UTC. **1352 of 4873 playlist entries (27.7%)** have guide
 | Andorra | 1 | 0 | 0% |
 | Austria | 36 | 15 | 42% |
 | Belarus | 18 | 1 | 6% |
-| Belgium | 42 | 12 | 29% |
+| Belgium | 42 | 13 | 31% |
 | Bosnia and Herzegovina | 12 | 3 | 25% |
 | Bulgaria | 70 | 36 | 51% |
 | Croatia | 22 | 16 | 73% |
