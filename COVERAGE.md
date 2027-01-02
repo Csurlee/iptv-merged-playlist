@@ -1,6 +1,6 @@
 # EPG coverage
 
-Built 2027-01-01 13:33 UTC. **1338 of 4873 playlist entries (27.5%)** have guide data; 978 guide channels, 139560 programmes, 7 days ahead.
+Built 2027-01-02 12:13 UTC. **1334 of 4873 playlist entries (27.4%)** have guide data; 974 guide channels, 142159 programmes, 7 days ahead.
 
 | Country | Entries | With guide | % |
 |---|---:|---:|---:|
@@ -10,7 +10,7 @@ Built 2027-01-01 13:33 UTC. **1338 of 4873 playlist entries (27.5%)** have guide
 | Belarus | 18 | 1 | 6% |
 | Belgium | 42 | 13 | 31% |
 | Bosnia and Herzegovina | 12 | 3 | 25% |
-| Bulgaria | 70 | 34 | 49% |
+| Bulgaria | 70 | 29 | 41% |
 | Croatia | 22 | 16 | 73% |
 | Cyprus | 13 | 3 | 23% |
 | Czech Republic | 103 | 81 | 79% |
@@ -18,7 +18,7 @@ Built 2027-01-01 13:33 UTC. **1338 of 4873 playlist entries (27.5%)** have guide
 | Estonia | 24 | 0 | 0% |
 | Faroe Islands | 2 | 0 | 0% |
 | Finland | 62 | 35 | 56% |
-| France | 433 | 153 | 35% |
+| France | 433 | 154 | 36% |
 | Germany | 385 | 102 | 26% |
 | Greece | 97 | 44 | 45% |
 | Hungary | 121 | 70 | 58% |
@@ -50,4 +50,4 @@ Built 2027-01-01 13:33 UTC. **1338 of 4873 playlist entries (27.5%)** have guide
 | Ukraine | 100 | 23 | 23% |
 | United Kingdom | 483 | 82 | 17% |
 
-Sources that failed to download this run: ee, ie, mc, md, sk
+Sources that failed to download this run: cy, ee, ie, mc, md, sk
